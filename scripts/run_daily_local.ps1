@@ -61,6 +61,13 @@ function VpnInUse() {
     } catch { }
     return $null
 }
+# 実行中はPCがスリープしないようにする（バッテリー動作中は5分操作が無いとスリープし、実行が止まる。2026-12-05・12-11に発生）。
+# （数値は ES_CONTINUOUS|ES_SYSTEM_REQUIRED。PowerShell 5.1では16進の0x80000001が負数になり呼び出せないため10進で書く）
+# プロセスの終了時に自動で解除される。ふたを閉じた場合や、手動でスリープした場合は防げない
+try {
+    Add-Type -Namespace DeedWin -Name Power -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint esFlags);'
+    if ([DeedWin.Power]::SetThreadExecutionState(2147483649) -ne 0) { Log "実行中はPCをスリープさせない設定にしました（ふたを閉じると止まります）" } else { Log "⚠️ スリープ防止の設定に失敗しました" }
+} catch { Log ("⚠️ スリープ防止の設定に失敗しました: " + $_.Exception.Message) }
 $vpnName = VpnInUse
 if ($vpnName) { Log ("⚠️ VPN({0})経由で通信しています。Cloudflareに遮断されやすいため、遮断された場合はVPNを切断するか、python.exeをVPNの対象外にしてください" -f $vpnName) }
 
@@ -119,7 +126,7 @@ $validateMsg = $null
 $valReport = Join-Path $logDir "validation_report.txt"
 $vrc = Run $py @("scripts/validate_data.py", "--db", $dbPath, "--prev", $prevDb, "--report", $valReport)
 if ($vrc -eq 4) {
-    $validateMsg = "データ検証で疑わしい車種を前回データに戻しました（詳細: $valReport）"
+    $validateMsg = "データ検証で異常が見つかり、疑わしい車種を前回データに戻す、または不正なレコードを除外しました（詳細: $valReport）"
     Log ("⚠️ " + $validateMsg)
 } elseif ($vrc -ne 0) {
     Finish $false "データ検証が異常終了したため公開しません（既存の公開データは変更なし）。ログ参照"

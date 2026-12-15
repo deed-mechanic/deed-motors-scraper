@@ -7,7 +7,8 @@
 
 使い方:
   python scripts/validate_data.py --db scripts/price_db.json --prev <前回のdb> [--report <出力先>]
-終了コード: 0=異常なし / 4=疑わしい車種を前回データに戻した（dbを書き換えた） / 1=検証自体が失敗
+終了コード: 0=異常なし（不正なレコードを10件未満削除しただけの場合を含む） /
+            4=疑わしい車種を前回データに戻した、またはレコード削除が10件以上（dbを書き換えた） / 1=検証自体が失敗
 
 検証内容
   [E] 誤りとみなして除外・差し戻すもの
@@ -48,6 +49,7 @@ BRAND_ALIASES = {
 VALID_DRIVE = {"4WD", "2WD", "不明"}
 PRICE_MIN, PRICE_MAX = 1.0, 500.0
 YEAR_MIN, YEAR_MAX = 1990, 2027
+DROP_FAIL = 10  # レコード単位の削除がこの件数以上なら、取得の異常とみなして「失敗」扱いにする（未満は成功、内容はログに残す）
 SMALL_N, SPREAD_RATIO = 5, 3.0  # W5: この件数以下で、最高値が最安値の何倍以上なら警告するか
 
 
@@ -202,6 +204,8 @@ def main():
         lines.append(f"  [W] {k}: {msg}")
     if len(warns) > 60:
         lines.append(f"  [W] ...ほか{len(warns) - 60}件")
+    if dropped and not reverted and sum(dropped.values()) < DROP_FAIL:
+        lines.append(f"  （削除した不正レコードは{sum(dropped.values())}件と少数のため、結果は成功として扱います）")
     text = "\n".join(lines)
     print(text)
     if a.report:
@@ -216,7 +220,7 @@ def main():
         with open(a.db, "w", encoding="utf-8") as f:
             json.dump(doc, f, ensure_ascii=False, indent=2)
         print(f"検証結果を反映して保存: {doc['total_models']}車種 {doc['total_records']}件")
-    sys.exit(4 if (reverted or dropped) else 0)
+    sys.exit(4 if (reverted or sum(dropped.values()) >= DROP_FAIL) else 0)
 
 
 def _is_flagged_in_prev(k, prev):
