@@ -22,6 +22,7 @@ BADGE_RE = re.compile(
 
 
 UPDATED_AT_RE = re.compile(r'const PRICE_DB_UPDATED_AT = "[^"]*";')
+SOLD_DB_RE = re.compile(r'const SOLD_DB = [^\n]*;')
 
 
 def strip_dynamic(html: str) -> str:
@@ -36,6 +37,7 @@ def strip_dynamic(html: str) -> str:
             html = html[:start] + "__PRICE_DB__" + html[end + 2:]
     html = BADGE_RE.sub("", html)
     html = UPDATED_AT_RE.sub("", html)
+    html = SOLD_DB_RE.sub("", html)  # 毎晩 build_html.py が埋め込む売却済みデータ
     return html
 
 

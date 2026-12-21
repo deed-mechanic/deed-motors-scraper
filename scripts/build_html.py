@@ -13,6 +13,7 @@ def main():
     parser.add_argument("--db",       required=True)
     parser.add_argument("--fallback", default="")
     parser.add_argument("--out",      required=True)
+    parser.add_argument("--sold",     default="", help="掲載が消えた車種の最終掲載データ（既定: --db と同じフォルダの sold_db.json）")
     args = parser.parse_args()
 
     # テンプレート読み込み
@@ -81,6 +82,22 @@ def main():
     html, n_ua = updated_at_pattern.subn(updated_at_const, html, count=1)
     if n_ua == 0:
         log.warning('PRICE_DB_UPDATED_AT が見つからず更新できませんでした')
+
+    # SOLD_DB（掲載が消えた車種の最終掲載データ）を埋め込む。メニューにある車種で、現在の掲載が0件のものだけ。
+    # テンプレートに SOLD_DB が無い場合（バイリンガル版など）は何もしない
+    sold_path = Path(args.sold) if args.sold else Path(args.db).parent / "sold_db.json"
+    sold_data = {}
+    if sold_path.exists():
+        try:
+            for k, v in json.loads(sold_path.read_text(encoding="utf-8-sig")).get("data", {}).items():
+                if not data.get(k) and f's:"{k.split("|", 1)[-1]}"' in html:
+                    sold_data[k] = v
+        except (ValueError, AttributeError):
+            log.warning(f"{sold_path} を読めませんでした。SOLD_DBは空にします")
+    sold_js = "const SOLD_DB = " + json.dumps(sold_data, ensure_ascii=False, separators=(",", ":")) + ";"
+    html, n_sold = re.subn(r"const SOLD_DB = [^\n]*;", lambda m: sold_js, html, count=1)
+    if n_sold:
+        log.info(f"SOLD_DB: {len(sold_data)}車種")
 
     # 更新日時バッジ追加（既存バッジは除去してから1個だけ挿入する＝べき等。
     # そうしないとテンプレートに古いバッジが残っていた場合に無限に積み重なる）

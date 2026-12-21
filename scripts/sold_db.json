@@ -1,0 +1,181 @@
+{
+ "updated_at": "2026-12-22 00:26",
+ "data": {
+  "audi|a4-b8": {
+   "last_seen": "2026-12-21",
+   "gone_since": "2026-12-22",
+   "n": 1,
+   "records": [
+    {
+     "year": 2011,
+     "drive": "4WD",
+     "mileage": "100,000 km",
+     "color": "不明",
+     "import_year": 2021,
+     "price": 22.8,
+     "wheel": "LHD"
+    }
+   ]
+  },
+  "audi|a6-c8": {
+   "last_seen": "2026-12-19",
+   "gone_since": "2026-12-20",
+   "n": 1,
+   "records": [
+    {
+     "year": 2018,
+     "drive": "4WD",
+     "mileage": "105,000 km",
+     "color": "不明",
+     "import_year": 2026,
+     "price": 42.0,
+     "wheel": "RHD"
+    }
+   ]
+  },
+  "honda|odyssey": {
+   "last_seen": "2026-11-02",
+   "gone_since": "2026-11-03",
+   "n": 1,
+   "records": [
+    {
+     "year": 2017,
+     "drive": "不明",
+     "mileage": "140 km",
+     "color": "不明",
+     "import_year": 2024,
+     "price": 25.0
+    }
+   ]
+  },
+  "hyundai|palisade": {
+   "last_seen": "2026-12-03",
+   "gone_since": "2026-12-04",
+   "n": 1,
+   "records": [
+    {
+     "year": 2020,
+     "drive": "4WD",
+     "mileage": "55,888 km",
+     "color": "不明",
+     "import_year": 2020,
+     "price": 70.0,
+     "wheel": "LHD"
+    }
+   ]
+  },
+  "lexus|rx-al10-gas": {
+   "last_seen": "2026-07-21",
+   "gone_since": "2026-07-21",
+   "n": 2,
+   "records": [
+    {
+     "year": 2007,
+     "drive": "不明",
+     "mileage": "131,688 km",
+     "color": "黄",
+     "import_year": 2026,
+     "price": 15.5
+    },
+    {
+     "year": 2013,
+     "drive": "不明",
+     "mileage": "106,250 km",
+     "color": "不明",
+     "import_year": 2026,
+     "price": 48.0
+    }
+   ]
+  },
+  "lexus|rx-al20": {
+   "last_seen": "2026-07-07",
+   "gone_since": "2026-07-08",
+   "n": 1,
+   "records": [
+    {
+     "year": 2016,
+     "drive": "4WD",
+     "mileage": "118,000 km",
+     "color": "不明",
+     "import_year": 2026,
+     "price": 80.0
+    }
+   ]
+  },
+  "lexus|rx-al20-gas": {
+   "last_seen": "2026-07-20",
+   "gone_since": "2026-07-20",
+   "n": 1,
+   "records": [
+    {
+     "year": 2016,
+     "drive": "4WD",
+     "mileage": "60 km",
+     "color": "不明",
+     "import_year": 2026,
+     "price": 90.0
+    }
+   ]
+  },
+  "lexus|rx-al30-350": {
+   "last_seen": "2026-07-21",
+   "gone_since": "2026-07-21",
+   "n": 1,
+   "records": [
+    {
+     "year": 2023,
+     "drive": "不明",
+     "mileage": "不明",
+     "color": "不明",
+     "import_year": 2026,
+     "price": 158.0
+    }
+   ]
+  },
+  "porsche|boxster": {
+   "last_seen": "2026-10-14",
+   "gone_since": "2026-10-15",
+   "n": 1,
+   "records": [
+    {
+     "year": 2017,
+     "drive": "不明",
+     "mileage": "44,000 km",
+     "color": "不明",
+     "import_year": 2025,
+     "price": 230.0
+    }
+   ]
+  },
+  "porsche|cayman": {
+   "last_seen": "2026-12-10",
+   "gone_since": "2026-12-11",
+   "n": 1,
+   "records": [
+    {
+     "year": 2019,
+     "drive": "不明",
+     "mileage": "15,000 km",
+     "color": "不明",
+     "import_year": 2019,
+     "price": 260.0
+    }
+   ]
+  },
+  "volkswagen|golf-8": {
+   "last_seen": "2026-12-03",
+   "gone_since": "2026-12-04",
+   "n": 1,
+   "records": [
+    {
+     "year": 2019,
+     "drive": "不明",
+     "mileage": "150 km",
+     "color": "不明",
+     "import_year": 2020,
+     "price": 30.0
+    }
+   ]
+  }
+ }
+}

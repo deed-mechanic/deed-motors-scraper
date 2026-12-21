@@ -1036,6 +1036,8 @@ input[type=number]::placeholder {
 // 価格DB（үнэгүй.mn 実績 2024-2025）
 // ============================================================
 const PRICE_DB_UPDATED_AT = "UNEGUI.MN実データ 2026-12-22 00:26";
+// 掲載が消えた車種の最終掲載データ（売却済み・取り下げの可能性）。scripts/update_sold.py が作る sold_db.json を build_html.py が埋め込む
+const SOLD_DB = {"audi|a4-b8":{"last_seen":"2026-12-21","gone_since":"2026-12-22","n":1,"records":[{"year":2011,"drive":"4WD","mileage":"100,000 km","color":"不明","import_year":2021,"price":22.8,"wheel":"LHD"}]},"audi|a6-c8":{"last_seen":"2026-12-19","gone_since":"2026-12-20","n":1,"records":[{"year":2018,"drive":"4WD","mileage":"105,000 km","color":"不明","import_year":2026,"price":42.0,"wheel":"RHD"}]},"honda|odyssey":{"last_seen":"2026-11-02","gone_since":"2026-11-03","n":1,"records":[{"year":2017,"drive":"不明","mileage":"140 km","color":"不明","import_year":2024,"price":25.0}]},"hyundai|palisade":{"last_seen":"2026-12-03","gone_since":"2026-12-04","n":1,"records":[{"year":2020,"drive":"4WD","mileage":"55,888 km","color":"不明","import_year":2020,"price":70.0,"wheel":"LHD"}]},"porsche|boxster":{"last_seen":"2026-10-14","gone_since":"2026-10-15","n":1,"records":[{"year":2017,"drive":"不明","mileage":"44,000 km","color":"不明","import_year":2025,"price":230.0}]},"porsche|cayman":{"last_seen":"2026-12-10","gone_since":"2026-12-11","n":1,"records":[{"year":2019,"drive":"不明","mileage":"15,000 km","color":"不明","import_year":2019,"price":260.0}]},"volkswagen|golf-8":{"last_seen":"2026-12-03","gone_since":"2026-12-04","n":1,"records":[{"year":2019,"drive":"不明","mileage":"150 km","color":"不明","import_year":2020,"price":30.0}]}};
 const PRICE_DB = {
   "toyota|c-hr":[
     {year:2017,drive:"2WD",mileage:"130,000 km",color:"不明",import_year:2026,price:41.9,wheel:"RHD"},
@@ -5705,6 +5707,24 @@ function updatePart2And3(maker, modelSlug, carYear, driveType, wheelSide, import
   const prices=cars.map(c=>c.price).filter(Boolean);
   if(prices.length===0){
     prev.style.display="block"; prev.className="mkt-box no-data";
+    const sold = (PRICE_DB[key]||[]).length===0 ? SOLD_DB[key] : null;
+    if(sold){
+      // 現在の掲載が0件で、最終掲載データが残っている車種: 自動査定額は出さず、参考として最終掲載だけ表示する
+      const rows = sold.records.slice().sort((a,b)=>(b.year-a.year)||(b.price-a.price)).map(c=>{
+        const near = yr>0 && Math.abs(c.year-yr)<=2;
+        return "<tr"+(near?" style='font-weight:700;background:#fff8e1;'":"")+"><td style='padding:2px 8px;'>"+c.year+"年</td><td style='padding:2px 8px;'>"+c.drive+
+          (c.wheel?(c.wheel==="LHD"?" (左H)":" (右H)"):"")+"</td><td style='padding:2px 8px;'>"+(c.mileage||"")+"</td><td style='padding:2px 8px;'>輸入"+(c.import_year||"?")+"年</td><td style='padding:2px 8px;text-align:right;'>"+c.price.toFixed(1)+" сая ₮</td></tr>";
+      }).join("");
+      prev.innerHTML="<div style='font-weight:700;color:#C8102E;margin-bottom:4px;'>⚠️ 現在UNEGUI.MNに掲載がありません（売却済み・取り下げの可能性）</div>"+
+        "<div style='font-size:11px;color:#555;margin-bottom:6px;'>最終掲載 "+sold.last_seen+"（"+sold.n+"件）／ 掲載終了を確認 "+sold.gone_since+"。"+
+        "<b>自動の査定額は出しません。</b>最終掲載の売り出し価格（成約価格ではありません）を参考にしてください。黄色の行は査定車の生産年±2年"+
+        " / Одоогоор зарагдаагүй. Сүүлийн зар (үнэ нь хүссэн үнэ, борлуулсан үнэ биш)</div>"+
+        "<table style='font-size:12px;border-collapse:collapse;'>"+rows+"</table>";
+      tiBox.style.display="none"; noDataBox.style.display="block";
+      rcWrap.style.display="none"; noResMsg.style.display="block";
+      mktWrap.style.display="none";
+      return;
+    }
     prev.innerHTML="⚠️ 該当する市場データなし。駆動方式・生産年を「指定なし」に変更してください";
     tiBox.style.display="none"; noDataBox.style.display="block";
     rcWrap.style.display="none"; noResMsg.style.display="block";

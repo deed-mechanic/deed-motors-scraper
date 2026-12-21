@@ -135,13 +135,19 @@ if (Test-Path $valReport) { Get-Content $valReport -Encoding UTF8 | Select-Objec
 # 検証で車種を戻した場合があるので、公開する件数を読み直す
 $d = Get-Content $dbPath -Raw -Encoding UTF8 | ConvertFrom-Json
 
+# 掲載が消えた車種（売却済み・取り下げの可能性）の最終掲載データを sold_db.json に残す。査定画面で参考表示する（失敗しても公開は止めない）
+if (Test-Path $prevDb) {
+    $soldOut = & $py scripts/update_sold.py --db $dbPath --prev $prevDb 2>&1 | Out-String
+    if ($LASTEXITCODE -eq 0) { Log ("   " + $soldOut.Trim()) } else { Log ("⚠️ 売却済みデータの更新に失敗しました（公開は続行）: " + $soldOut.Trim()) }
+}
+
 # 整合チェック（確認用。失敗しても公開は止めない）: メニューにあるのにデータが無い車種、前回から消えた車種を記録
 if (Test-Path $prevDb) { Run $py @("scripts/check_consistency.py", "--old", $prevDb) | Out-Null } else { Run $py @("scripts/check_consistency.py") | Out-Null }
 
 if ((Run $py @("scripts/build_html.py", "--template", "templates/deed_motors_PC_v3_template.html", "--db", "scripts/price_db.json", "--out", "index.html")) -ne 0) { Finish $false "HTML生成(日本語)失敗" }
 if ((Run $py @("scripts/build_html.py", "--template", "templates/deed_motors_PC_v3_BILINGUAL_template.html", "--db", "scripts/price_db.json", "--out", "bilingual.html")) -ne 0) { Finish $false "HTML生成(バイリンガル)失敗" }
 
-Run "git" @("add", "scripts/price_db.json", "index.html", "bilingual.html") | Out-Null
+Run "git" @("add", "scripts/price_db.json", "scripts/sold_db.json", "index.html", "bilingual.html") | Out-Null
 & git diff --staged --quiet
 if ($LASTEXITCODE -eq 0) { Finish $true "取得成功（前回から変更なし）" }
 $msg = "価格データ更新 " + (Get-Date).ToUniversalTime().ToString("yyyy-MM-dd HH:mm") + " UTC（ローカルPC取得）"
