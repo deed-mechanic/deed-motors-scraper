@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23 00:29",
+  "updated_at": "2026-12-23 02:12",
   "source": "unegui.mn",
-  "total_records": 3528,
+  "total_records": 3525,
   "total_models": 144,
   "data": {
     "toyota|c-hr": [
@@ -3477,7 +3477,7 @@
         "mileage": "98,000 km",
         "color": "不明",
         "import_year": 2015,
-        "price": 165.0,
+        "price": 150.0,
         "_fulltext": "Toyota Land Cruiser 200, 2014/2015 98,000 км · Автомат · 4.6 л · Бензин",
         "wheel": "LHD"
       },
@@ -3669,6 +3669,16 @@
         "import_year": 2026,
         "price": 165.0,
         "_fulltext": "Toyota Land Cruiser 200, 2018/2026 92,778 км · Автомат · 4.6 л · Бензин",
+        "wheel": "LHD"
+      },
+      {
+        "year": 2014,
+        "drive": "4WD",
+        "mileage": "98,200 km",
+        "color": "不明",
+        "import_year": 2014,
+        "price": 154.0,
+        "_fulltext": "Toyota Land Cruiser 200, 2014/2014 98,200 км · Автомат · 4.6 л · Бензин",
         "wheel": "LHD"
       },
       {
@@ -5529,16 +5539,6 @@
         "import_year": 2026,
         "price": 119.8,
         "_fulltext": "Toyota Land cruiser Prado 150, 2023/2026 35,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2022,
-        "drive": "4WD",
-        "mileage": "40,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 95.0,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2022/2025 40,000 км · Автомат · 2.7 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -7581,6 +7581,15 @@
         "wheel": "RHD"
       },
       {
+        "year": 2015,
+        "drive": "4WD",
+        "mileage": "200,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 65.0,
+        "wheel": "RHD"
+      },
+      {
         "year": 2018,
         "drive": "4WD",
         "mileage": "110,000 km",
@@ -7911,15 +7920,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 98.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2015,
-        "drive": "4WD",
-        "mileage": "150,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 65.0,
         "wheel": "RHD"
       },
       {
@@ -8977,15 +8977,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 165.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2023,
-        "drive": "4WD",
-        "mileage": "100 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 170.0,
         "wheel": "RHD"
       }
     ],
@@ -13064,6 +13055,15 @@
         "_fulltext": "Toyota Aqua, 2016/2023 160,000 км · Автомат · 1.5 л · Бензин"
       },
       {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "170,000 km",
+        "color": "不明",
+        "import_year": 2021,
+        "price": 11.8,
+        "_fulltext": "Toyota Aqua, 2012/2021 170,000 км · Автомат · 1.5 л · Хайбрид"
+      },
+      {
         "year": 2014,
         "drive": "不明",
         "mileage": "200,000 km",
@@ -13244,15 +13244,6 @@
         "_fulltext": "Toyota Aqua, 2016/2025 148,000 км · Автомат · 1.5 л · Хайбрид"
       },
       {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "200,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 11.8,
-        "_fulltext": "Toyota Aqua, 2012/2021 200,000 км · Автомат · 1.5 л · Хайбрид"
-      },
-      {
         "year": 2014,
         "drive": "不明",
         "mileage": "200,000 km",
@@ -13402,7 +13393,7 @@
         "mileage": "254,253 km",
         "color": "不明",
         "import_year": 2021,
-        "price": 15.5,
+        "price": 15.0,
         "_fulltext": "Toyota Aqua, 2016/2021 254,253 км · Автомат · 1.5 л · Хайбрид"
       },
       {
@@ -13494,15 +13485,6 @@
         "import_year": 2026,
         "price": 25.0,
         "_fulltext": "Toyota Aqua, 2020/2026 90,470 км · Автомат · 1.5 л · Хайбрид"
-      },
-      {
-        "year": 2016,
-        "drive": "不明",
-        "mileage": "178,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 15.0,
-        "_fulltext": "Toyota Aqua, 2016/2026 178,000 км · Автомат · Цахилгаан · Бензин"
       },
       {
         "year": 2018,
@@ -13935,15 +13917,6 @@
         "import_year": 2026,
         "price": 28.0,
         "_fulltext": "Toyota Aqua, 2022/2026 114,000 км · Автомат · 1.5 л · Бензин"
-      },
-      {
-        "year": 2019,
-        "drive": "不明",
-        "mileage": "1 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 17.0,
-        "_fulltext": "Toyota Aqua, 2019/2024 1 км · Автомат · 1.5 л · Бензин"
       }
     ],
     "toyota|rav4-50": [
@@ -15601,6 +15574,14 @@
         "price": 22.8
       },
       {
+        "year": 2016,
+        "drive": "不明",
+        "mileage": "95,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 36.5
+      },
+      {
         "year": 2012,
         "drive": "不明",
         "mileage": "110,000 km",
@@ -16327,14 +16308,6 @@
         "color": "不明",
         "import_year": 2018,
         "price": 14.0
-      },
-      {
-        "year": 2016,
-        "drive": "不明",
-        "mileage": "144,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 34.0
       }
     ],
     "toyota|corolla-axio": [
@@ -17408,6 +17381,16 @@
       }
     ],
     "nissan|x-trail-t31": [
+      {
+        "year": 2009,
+        "drive": "4WD",
+        "mileage": "200,000 km",
+        "color": "不明",
+        "import_year": 2018,
+        "price": 8.0,
+        "_fulltext": "Nissan X-Trail, 2009/2018 200,000 км · Механик · 2.0 л · Бензин",
+        "wheel": "RHD"
+      },
       {
         "year": 2003,
         "drive": "4WD",
@@ -24439,16 +24422,6 @@
         "price": 49.0,
         "_fulltext": "Lexus RX 450, 2010/2025",
         "wheel": "LHD"
-      },
-      {
-        "year": 2010,
-        "drive": "2WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2023,
-        "price": 37.0,
-        "_fulltext": "Lexus RX 450, 2010/2023",
-        "wheel": "RHD"
       }
     ],
     "lexus|rx-450h-al20": [
@@ -27204,15 +27177,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2016,
-        "drive": "2WD",
-        "mileage": "160,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 55.0,
-        "wheel": "RHD"
-      },
-      {
         "year": 2017,
         "drive": "4WD",
         "mileage": "158,000 km",
@@ -28684,6 +28648,16 @@
       }
     ],
     "hyundai|santa-fe-tm": [
+      {
+        "year": 2014,
+        "drive": "4WD",
+        "mileage": "160,000 km",
+        "color": "不明",
+        "import_year": 2018,
+        "price": 19.0,
+        "_fulltext": "Hyundai Santa-Fe, 2014/2018 160,000 км · Автомат · 2.4 л · Дизель",
+        "wheel": "LHD"
+      },
       {
         "year": 2017,
         "drive": "4WD",
