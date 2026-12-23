@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 02:12",
+ "updated_at": "2026-12-24 00:24",
  "data": {
   "audi|a4-b8": {
    "last_seen": "2026-12-21",
@@ -14,6 +14,22 @@
      "import_year": 2021,
      "price": 22.8,
      "wheel": "LHD"
+    }
+   ]
+  },
+  "honda|cr-v-5": {
+   "last_seen": "2026-12-23",
+   "gone_since": "2026-12-24",
+   "n": 1,
+   "records": [
+    {
+     "year": 2018,
+     "drive": "4WD",
+     "mileage": "104,061 km",
+     "color": "不明",
+     "import_year": 2026,
+     "price": 55.0,
+     "wheel": "RHD"
     }
    ]
   },
