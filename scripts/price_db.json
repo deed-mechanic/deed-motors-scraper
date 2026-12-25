@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 00:27",
+  "updated_at": "2026-12-25 10:11",
   "source": "unegui.mn",
-  "total_records": 3518,
+  "total_records": 3471,
   "total_models": 144,
   "data": {
     "toyota|c-hr": [
@@ -339,15 +339,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2019,
-        "drive": "2WD",
-        "mileage": "143,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 47.0,
-        "wheel": "RHD"
-      },
-      {
         "year": 2018,
         "drive": "2WD",
         "mileage": "154,000 km",
@@ -481,36 +472,45 @@
         "import_year": 2025,
         "price": 40.5,
         "wheel": "RHD"
-      },
+      }
+    ],
+    "toyota|harrier-80-hv": [
       {
-        "year": 2018,
-        "drive": "2WD",
-        "mileage": "150,000 km",
+        "year": 2014,
+        "drive": "4WD",
+        "mileage": "161,000 km",
         "color": "不明",
         "import_year": 2026,
-        "price": 42.0,
+        "price": 48.5,
         "wheel": "RHD"
       },
       {
-        "year": 2018,
-        "drive": "2WD",
-        "mileage": "113,000 km",
+        "year": 2019,
+        "drive": "4WD",
+        "mileage": "52,000 km",
         "color": "不明",
         "import_year": 2026,
-        "price": 45.5,
+        "price": 66.9,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2015,
+        "drive": "4WD",
+        "mileage": "195,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 48.5,
         "wheel": "RHD"
       },
       {
         "year": 2017,
-        "drive": "2WD",
-        "mileage": "170,000 km",
+        "drive": "4WD",
+        "mileage": "140,000 km",
         "color": "不明",
-        "import_year": 2024,
-        "price": 32.0,
+        "import_year": 2026,
+        "price": 56.0,
         "wheel": "RHD"
-      }
-    ],
-    "toyota|harrier-80-hv": [
+      },
       {
         "year": 2014,
         "drive": "4WD",
@@ -545,24 +545,6 @@
         "color": "不明",
         "import_year": 2025,
         "price": 75.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2015,
-        "drive": "4WD",
-        "mileage": "195,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 48.5,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2014,
-        "drive": "4WD",
-        "mileage": "177,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 48.5,
         "wheel": "RHD"
       },
       {
@@ -608,15 +590,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 63.8,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "52,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 66.9,
         "wheel": "RHD"
       },
       {
@@ -872,6 +845,15 @@
         "wheel": "RHD"
       },
       {
+        "year": 2021,
+        "drive": "4WD",
+        "mileage": "63,900 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 83.0,
+        "wheel": "RHD"
+      },
+      {
         "year": 2015,
         "drive": "4WD",
         "mileage": "124,000 km",
@@ -1013,15 +995,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 55.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2021,
-        "drive": "4WD",
-        "mileage": "63,900 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 83.0,
         "wheel": "RHD"
       },
       {
@@ -1365,116 +1338,6 @@
         "import_year": 2026,
         "price": 62.8,
         "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "130,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 59.0,
-        "wheel": "RHD"
-      }
-    ],
-    "toyota|harrier-80-gas": [
-      {
-        "year": 2017,
-        "drive": "2WD",
-        "mileage": "170,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 48.9,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2021,
-        "drive": "2WD",
-        "mileage": "101,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 64.8,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2014,
-        "drive": "4WD",
-        "mileage": "1,600,000 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 36.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "2WD",
-        "mileage": "109,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 55.5,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2021,
-        "drive": "4WD",
-        "mileage": "120,264 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 65.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2015,
-        "drive": "4WD",
-        "mileage": "120,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 38.8,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2020,
-        "drive": "2WD",
-        "mileage": "80,918 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 67.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2020,
-        "drive": "4WD",
-        "mileage": "14,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 82.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "120,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 50.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "110,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 58.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2020,
-        "drive": "2WD",
-        "mileage": "145,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 73.5,
-        "wheel": "RHD"
       }
     ],
     "toyota|harrier-60-hv": [
@@ -1521,6 +1384,24 @@
         "color": "不明",
         "import_year": 2021,
         "price": 25.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2006,
+        "drive": "4WD",
+        "mileage": "97,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 34.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2005,
+        "drive": "4WD",
+        "mileage": "170 km",
+        "color": "不明",
+        "import_year": 2015,
+        "price": 16.0,
         "wheel": "RHD"
       },
       {
@@ -1659,6 +1540,107 @@
         "wheel": "RHD"
       }
     ],
+    "toyota|harrier-80-gas": [
+      {
+        "year": 2017,
+        "drive": "2WD",
+        "mileage": "170,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 48.9,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2021,
+        "drive": "2WD",
+        "mileage": "101,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 64.8,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2014,
+        "drive": "4WD",
+        "mileage": "1,600,000 km",
+        "color": "不明",
+        "import_year": 2022,
+        "price": 36.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2020,
+        "drive": "2WD",
+        "mileage": "80,918 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 67.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2016,
+        "drive": "2WD",
+        "mileage": "109,000 km",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 55.5,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2021,
+        "drive": "4WD",
+        "mileage": "120,264 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 65.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2015,
+        "drive": "4WD",
+        "mileage": "120,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 38.8,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2020,
+        "drive": "4WD",
+        "mileage": "14,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 82.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2016,
+        "drive": "4WD",
+        "mileage": "120,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 50.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2016,
+        "drive": "4WD",
+        "mileage": "110,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 58.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2020,
+        "drive": "2WD",
+        "mileage": "145,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 73.5,
+        "wheel": "RHD"
+      }
+    ],
     "toyota|harrier-60-gas": [
       {
         "year": 2010,
@@ -1776,18 +1758,19 @@
         "import_year": 2016,
         "price": 11.5,
         "wheel": "RHD"
-      },
-      {
-        "year": 2003,
-        "drive": "2WD",
-        "mileage": "170,000 km",
-        "color": "不明",
-        "import_year": 2011,
-        "price": 12.0,
-        "wheel": "RHD"
       }
     ],
     "toyota|land-cruiser-300": [
+      {
+        "year": 2026,
+        "drive": "4WD",
+        "mileage": "不明",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 235.0,
+        "_fulltext": "Toyota Land Cruiser 300, 2026/2026 Автомат · 4.0 л · Бензин",
+        "wheel": "LHD"
+      },
       {
         "year": 2022,
         "drive": "4WD",
@@ -1806,16 +1789,6 @@
         "import_year": 2026,
         "price": 206.0,
         "_fulltext": "Toyota Land Cruiser 300, 2025/2026 13,000 км · Автомат · 4.0 л · Бензин",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2026,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 235.0,
-        "_fulltext": "Toyota Land Cruiser 300, 2026/2026 Автомат · 4.0 л · Бензин",
         "wheel": "LHD"
       },
       {
@@ -1921,11 +1894,31 @@
       {
         "year": 2026,
         "drive": "4WD",
-        "mileage": "4,900 km",
+        "mileage": "10 km",
         "color": "不明",
         "import_year": 2026,
-        "price": 230.0,
-        "_fulltext": "Toyota Land Cruiser 300, 2026/2026 4,900 км · Автомат · 0.4 л · Бензин",
+        "price": 220.0,
+        "_fulltext": "Toyota Land Cruiser 300, 2026/2026 10 км · Автомат · 4.0 л · Бензин",
+        "wheel": "LHD"
+      },
+      {
+        "year": 2024,
+        "drive": "4WD",
+        "mileage": "11,800 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 192.0,
+        "_fulltext": "Toyota Land Cruiser 300, 2024/2025 11,800 км · Автомат · 4.0 л · Бензин",
+        "wheel": "LHD"
+      },
+      {
+        "year": 2025,
+        "drive": "4WD",
+        "mileage": "30,450 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 192.0,
+        "_fulltext": "Toyota Land Cruiser 300, 2025/2025 30,450 км · Автомат · 4.0 л · Бензин",
         "wheel": "LHD"
       },
       {
@@ -2519,16 +2512,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2024,
-        "drive": "4WD",
-        "mileage": "11,800 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 192.0,
-        "_fulltext": "Toyota Land Cruiser 300, 2024/2025 11,800 км · Автомат · 4.0 л · Бензин",
-        "wheel": "LHD"
-      },
-      {
         "year": 2021,
         "drive": "4WD",
         "mileage": "50,000 km",
@@ -2849,17 +2832,27 @@
         "wheel": "LHD"
       },
       {
-        "year": 2022,
+        "year": 2026,
         "drive": "4WD",
-        "mileage": "65,000 km",
+        "mileage": "4,900 km",
         "color": "不明",
-        "import_year": 2022,
-        "price": 280.0,
-        "_fulltext": "Toyota Land Cruiser 300, 2022/2022 65,000 км · Автомат · 5.0 л · Бензин",
+        "import_year": 2026,
+        "price": 230.0,
+        "_fulltext": "Toyota Land Cruiser 300, 2026/2026 4,900 км · Автомат · 0.4 л · Бензин",
         "wheel": "LHD"
       }
     ],
     "toyota|land-cruiser-200": [
+      {
+        "year": 2014,
+        "drive": "4WD",
+        "mileage": "170,000 km",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 95.0,
+        "_fulltext": "Toyota Land Cruiser 200, 2014/2024 170,000 км · Автомат · 4.7 л · Бензин",
+        "wheel": "RHD"
+      },
       {
         "year": 2018,
         "drive": "4WD",
@@ -2909,16 +2902,6 @@
         "price": 115.0,
         "_fulltext": "Toyota Land Cruiser 200, 2012/2013 130,000 км · Автомат · 5.7 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2014,
-        "drive": "4WD",
-        "mileage": "170,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 95.0,
-        "_fulltext": "Toyota Land Cruiser 200, 2014/2024 170,000 км · Автомат · 4.7 л · Бензин",
-        "wheel": "RHD"
       },
       {
         "year": 2017,
@@ -4093,6 +4076,15 @@
     ],
     "toyota|land-cruiser-100": [
       {
+        "year": 1999,
+        "drive": "4WD",
+        "mileage": "310,000 km",
+        "color": "不明",
+        "import_year": 2012,
+        "price": 27.0,
+        "_fulltext": "Toyota Land Cruiser 100, 1999/2012 310,000 км · Автомат · 4.7 л · Бензин"
+      },
+      {
         "year": 2004,
         "drive": "4WD",
         "mileage": "200,000 km",
@@ -4203,6 +4195,46 @@
     ],
     "toyota|land-cruiser-prado-150": [
       {
+        "year": 2023,
+        "drive": "4WD",
+        "mileage": "20,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 123.8,
+        "_fulltext": "Toyota Land cruiser Prado 150, 2023/2026 20,000 км · Автомат · 2.7 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2023,
+        "drive": "4WD",
+        "mileage": "20,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 124.5,
+        "_fulltext": "Toyota Land cruiser Prado 150, 2023/2026 20,000 км · Автомат · 2.7 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2010,
+        "drive": "4WD",
+        "mileage": "130 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 88.0,
+        "_fulltext": "Toyota Land cruiser Prado 150, 2010/2025 130 км · Автомат · 4.0 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2022,
+        "drive": "4WD",
+        "mileage": "23,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 105.0,
+        "_fulltext": "Toyota Land cruiser Prado 150, 2022/2025 23,000 км · Автомат · 2.7 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
         "year": 2018,
         "drive": "4WD",
         "mileage": "80,000 km",
@@ -4220,26 +4252,6 @@
         "import_year": 2026,
         "price": 109.0,
         "_fulltext": "Toyota Land cruiser Prado 150, 2021/2026 100,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2023,
-        "drive": "4WD",
-        "mileage": "20,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 124.5,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2023/2026 20,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2023,
-        "drive": "4WD",
-        "mileage": "20,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 123.8,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2023/2026 20,000 км · Автомат · 2.7 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -4413,14 +4425,14 @@
         "wheel": "RHD"
       },
       {
-        "year": 2010,
+        "year": 2019,
         "drive": "4WD",
-        "mileage": "190,000 km",
+        "mileage": "135,000 km",
         "color": "不明",
-        "import_year": 2025,
-        "price": 70.0,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2010/2025 190,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
+        "import_year": 2019,
+        "price": 95.0,
+        "_fulltext": "Toyota Land cruiser Prado 150, 2019/2019 135,000 км · Автомат · 3.0 л · Дизель",
+        "wheel": "LHD"
       },
       {
         "year": 2012,
@@ -4520,6 +4532,26 @@
         "import_year": 2026,
         "price": 122.0,
         "_fulltext": "Toyota Land cruiser Prado 150, 2021/2026 21,700 км · Автомат · 2.7 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2021,
+        "drive": "4WD",
+        "mileage": "96,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 110.0,
+        "_fulltext": "Toyota Land cruiser Prado 150, 2021/2026 96,000 км · Автомат · 2.7 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2019,
+        "drive": "4WD",
+        "mileage": "79,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 108.0,
+        "_fulltext": "Toyota Land cruiser Prado 150, 2019/2026 79,000 км · Автомат · 2.7 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -4865,16 +4897,6 @@
       {
         "year": 2023,
         "drive": "4WD",
-        "mileage": "71,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 95.0,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2023/2024 71,000 км · Автомат · 2.8 л · Дизель",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2023,
-        "drive": "4WD",
         "mileage": "30,000 km",
         "color": "不明",
         "import_year": 2025,
@@ -5103,26 +5125,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2021,
-        "drive": "4WD",
-        "mileage": "96,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 110.0,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2021/2026 96,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "79,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 108.0,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2019/2026 79,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
         "year": 2012,
         "drive": "4WD",
         "mileage": "1,355,000 km",
@@ -5303,16 +5305,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2022,
-        "drive": "4WD",
-        "mileage": "56,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 105.0,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2022/2024 56,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
         "year": 2020,
         "drive": "4WD",
         "mileage": "71,000 km",
@@ -5420,26 +5412,6 @@
         "import_year": 2019,
         "price": 66.0,
         "_fulltext": "Toyota Land cruiser Prado 150, 2010/2019 Автомат · 4.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2011,
-        "drive": "4WD",
-        "mileage": "150,000 km",
-        "color": "不明",
-        "import_year": 2020,
-        "price": 70.0,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2011/2020 150,000 км · Автомат · 4.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "102,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 95.0,
-        "_fulltext": "Toyota Land cruiser Prado 150, 2019/2026 102,000 км · Автомат · 2.7 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -6030,15 +6002,6 @@
         "_fulltext": "Toyota Land cruiser Prado 120, 2004/2022 190,000 км · Автомат · 3.4 л · Бензин"
       },
       {
-        "year": 2005,
-        "drive": "4WD",
-        "mileage": "260,000 km",
-        "color": "不明",
-        "import_year": 2014,
-        "price": 37.0,
-        "_fulltext": "Toyota Land cruiser Prado 120, 2005/2014 260,000 км · Автомат · 3.4 л · Бензин"
-      },
-      {
         "year": 2008,
         "drive": "4WD",
         "mileage": "157,000 km",
@@ -6138,6 +6101,15 @@
         "import_year": 2026,
         "price": 152.9,
         "_fulltext": "Toyota Land cruiser Prado 250, 2025/2026 14,354 км · Автомат · 2.7 л · Бензин"
+      },
+      {
+        "year": 2025,
+        "drive": "4WD",
+        "mileage": "28,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 153.0,
+        "_fulltext": "Toyota Land cruiser Prado 250, 2025/2026 28,000 км · Автомат · 2.7 л · Бензин"
       },
       {
         "year": 2025,
@@ -6370,16 +6342,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2024,
-        "drive": "4WD",
-        "mileage": "26,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 89.0,
-        "_fulltext": "Toyota Crown, 2024/2026 26,000 км · Автомат · 2.5 л · Хайбрид",
-        "wheel": "RHD"
-      },
-      {
         "year": 2023,
         "drive": "4WD",
         "mileage": "135,000 km",
@@ -6387,6 +6349,16 @@
         "import_year": 2026,
         "price": 88.0,
         "_fulltext": "Toyota Crown, 2023/2026 135,000 км · Автомат · 2.5 л · Хайбрид",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2024,
+        "drive": "4WD",
+        "mileage": "26,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 89.0,
+        "_fulltext": "Toyota Crown, 2024/2026 26,000 км · Автомат · 2.5 л · Хайбрид",
         "wheel": "RHD"
       },
       {
@@ -6407,16 +6379,6 @@
         "import_year": 2026,
         "price": 106.0,
         "_fulltext": "Toyota Crown, 2022/2026 107,000 км · Автомат · 2.4 л · Хайбрид",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2023,
-        "drive": "4WD",
-        "mileage": "39,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 95.0,
-        "_fulltext": "Toyota Crown, 2023/2026 39,000 км · Автомат · 2.5 л · Хайбрид",
         "wheel": "RHD"
       }
     ],
@@ -6449,15 +6411,6 @@
         "_fulltext": "Toyota Sai, 2010/2024 180,000 км · Автомат · 2.4 л · Хайбрид"
       },
       {
-        "year": 2013,
-        "drive": "不明",
-        "mileage": "112,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 29.5,
-        "_fulltext": "Toyota Sai, 2013/2026 112,000 км · Автомат · 2.4 л · Хайбрид"
-      },
-      {
         "year": 2014,
         "drive": "不明",
         "mileage": "200,000 km",
@@ -6474,6 +6427,15 @@
         "import_year": 2026,
         "price": 30.5,
         "_fulltext": "Toyota Sai, 2013/2026 170,000 км · Автомат · 2.4 л · Хайбрид"
+      },
+      {
+        "year": 2010,
+        "drive": "不明",
+        "mileage": "130,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 21.8,
+        "_fulltext": "Toyota Sai, 2010/2026 130,000 км · Автомат · 2.4 л · Хайбрид"
       },
       {
         "year": 2013,
@@ -6575,6 +6537,15 @@
         "_fulltext": "Toyota Sai, 2016/2026 97,000 км · Автомат · 2.4 л · Хайбрид"
       },
       {
+        "year": 2013,
+        "drive": "不明",
+        "mileage": "107,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 29.5,
+        "_fulltext": "Toyota Sai, 2013/2025 107,000 км · Автомат · 2.4 л · Хайбрид"
+      },
+      {
         "year": 2010,
         "drive": "不明",
         "mileage": "136,000 km",
@@ -6591,6 +6562,42 @@
         "import_year": 2018,
         "price": 13.0,
         "_fulltext": "Toyota Sai, 2010/2018 215,000 км · Автомат · 2.4 л · Хайбрид"
+      },
+      {
+        "year": 2010,
+        "drive": "不明",
+        "mileage": "163,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 20.8,
+        "_fulltext": "Toyota Sai, 2010/2026 163,000 км · Автомат · 2.4 л · Хайбрид"
+      },
+      {
+        "year": 2010,
+        "drive": "不明",
+        "mileage": "193,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 23.2,
+        "_fulltext": "Toyota Sai, 2010/2026 193,000 км · Автомат · 2.4 л · Хайбрид"
+      },
+      {
+        "year": 2013,
+        "drive": "不明",
+        "mileage": "46,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 36.5,
+        "_fulltext": "Toyota Sai, 2013/2026 46,000 км · Автомат · 2.4 л · Хайбрид"
+      },
+      {
+        "year": 2013,
+        "drive": "不明",
+        "mileage": "104,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 26.0,
+        "_fulltext": "Toyota Sai, 2013/2026 104,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
         "year": 2013,
@@ -6636,24 +6643,6 @@
         "import_year": 2023,
         "price": 18.0,
         "_fulltext": "Toyota Sai, 2011/2023 183,000 км · Автомат · 2.4 л · Хайбрид"
-      },
-      {
-        "year": 2010,
-        "drive": "不明",
-        "mileage": "193,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 23.2,
-        "_fulltext": "Toyota Sai, 2010/2026 193,000 км · Автомат · 2.4 л · Хайбрид"
-      },
-      {
-        "year": 2010,
-        "drive": "不明",
-        "mileage": "163,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 20.8,
-        "_fulltext": "Toyota Sai, 2010/2026 163,000 км · Автомат · 2.4 л · Хайбрид"
       },
       {
         "year": 2011,
@@ -7097,15 +7086,6 @@
         "_fulltext": "Toyota Sai, 2016/2022 106,000 км · Автомат · 2.3 л · Хайбрид"
       },
       {
-        "year": 2010,
-        "drive": "不明",
-        "mileage": "140,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 21.8,
-        "_fulltext": "Toyota Sai, 2010/2026 140,000 км · Автомат · 2.1 л · Хайбрид"
-      },
-      {
         "year": 2009,
         "drive": "不明",
         "mileage": "242,000 km",
@@ -7509,18 +7489,18 @@
         "import_year": 2023,
         "price": 26.5,
         "_fulltext": "Toyota Sai, 2014/2023 160 км · Автомат · 2.4 л · Хайбрид"
-      },
-      {
-        "year": 2013,
-        "drive": "不明",
-        "mileage": "110,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 29.0,
-        "_fulltext": "Toyota Sai, 2013/2025 110,000 км · Автомат · 2.5 л · Хайбрид"
       }
     ],
     "toyota|alphard-20": [
+      {
+        "year": 2012,
+        "drive": "4WD",
+        "mileage": "193,959 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 28.0,
+        "wheel": "RHD"
+      },
       {
         "year": 2012,
         "drive": "4WD",
@@ -7567,12 +7547,12 @@
         "wheel": "RHD"
       },
       {
-        "year": 2013,
+        "year": 2009,
         "drive": "4WD",
-        "mileage": "240 km",
+        "mileage": "280,000 km",
         "color": "不明",
-        "import_year": 2023,
-        "price": 21.8,
+        "import_year": 2024,
+        "price": 27.0,
         "wheel": "RHD"
       },
       {
@@ -7735,15 +7715,6 @@
         "color": "不明",
         "import_year": 2024,
         "price": 27.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2012,
-        "drive": "2WD",
-        "mileage": "160,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 28.0,
         "wheel": "RHD"
       },
       {
@@ -8159,15 +8130,6 @@
         "import_year": 2025,
         "price": 39.9,
         "wheel": "RHD"
-      },
-      {
-        "year": 2009,
-        "drive": "4WD",
-        "mileage": "250,000 km",
-        "color": "不明",
-        "import_year": 2018,
-        "price": 16.0,
-        "wheel": "RHD"
       }
     ],
     "toyota|alphard-30": [
@@ -8205,6 +8167,15 @@
         "color": "不明",
         "import_year": 2026,
         "price": 67.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2017,
+        "drive": "4WD",
+        "mileage": "120,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 52.0,
         "wheel": "RHD"
       },
       {
@@ -8286,6 +8257,15 @@
         "color": "不明",
         "import_year": 2026,
         "price": 79.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2016,
+        "drive": "4WD",
+        "mileage": "189,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 79.5,
         "wheel": "RHD"
       },
       {
@@ -8890,15 +8870,6 @@
         "import_year": 2026,
         "price": 55.0,
         "wheel": "RHD"
-      },
-      {
-        "year": 2018,
-        "drive": "4WD",
-        "mileage": "151,364 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 70.0,
-        "wheel": "RHD"
       }
     ],
     "toyota|alphard-40": [
@@ -9004,6 +8975,15 @@
         "wheel": "RHD"
       },
       {
+        "year": 2012,
+        "drive": "4WD",
+        "mileage": "180 km",
+        "color": "不明",
+        "import_year": 2019,
+        "price": 26.0,
+        "wheel": "RHD"
+      },
+      {
         "year": 2008,
         "drive": "4WD",
         "mileage": "250 km",
@@ -9082,15 +9062,6 @@
         "color": "不明",
         "import_year": 2025,
         "price": 33.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2011,
-        "drive": "4WD",
-        "mileage": "230,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 31.0,
         "wheel": "RHD"
       },
       {
@@ -9441,7 +9412,7 @@
         "mileage": "194,000 km",
         "color": "不明",
         "import_year": 2025,
-        "price": 39.5,
+        "price": 41.5,
         "wheel": "RHD"
       },
       {
@@ -9551,42 +9522,6 @@
         "import_year": 2023,
         "price": 28.0,
         "wheel": "RHD"
-      },
-      {
-        "year": 2014,
-        "drive": "4WD",
-        "mileage": "190,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 35.8,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2010,
-        "drive": "4WD",
-        "mileage": "170,000 km",
-        "color": "不明",
-        "import_year": 2020,
-        "price": 28.5,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2011,
-        "drive": "4WD",
-        "mileage": "210,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 21.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2013,
-        "drive": "2WD",
-        "mileage": "250,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 36.0,
-        "wheel": "RHD"
       }
     ],
     "toyota|vellfire-30": [
@@ -9645,6 +9580,15 @@
         "wheel": "RHD"
       },
       {
+        "year": 2017,
+        "drive": "2WD",
+        "mileage": "85,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 49.0,
+        "wheel": "RHD"
+      },
+      {
         "year": 2016,
         "drive": "4WD",
         "mileage": "170,000 km",
@@ -9687,15 +9631,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 50.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2017,
-        "drive": "2WD",
-        "mileage": "85,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 49.0,
         "wheel": "RHD"
       },
       {
@@ -9939,15 +9874,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 69.5,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2017,
-        "drive": "4WD",
-        "mileage": "150,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 47.5,
         "wheel": "RHD"
       },
       {
@@ -10234,15 +10160,6 @@
     ],
     "toyota|prius-30": [
       {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "180,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 20.8,
-        "_fulltext": "Toyota Prius 30, 2012/2025 180,000 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
         "year": 2013,
         "drive": "不明",
         "mileage": "100,000 km",
@@ -10250,6 +10167,15 @@
         "import_year": 2026,
         "price": 23.2,
         "_fulltext": "Toyota Prius 30, 2013/2026 100,000 км · Автомат · 1.8 л · Хайбрид"
+      },
+      {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "180,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 20.8,
+        "_fulltext": "Toyota Prius 30, 2012/2025 180,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
         "year": 2013,
@@ -10414,15 +10340,6 @@
         "_fulltext": "Toyota Prius 30, 2012/2019 224,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "290 km",
-        "color": "不明",
-        "import_year": 2019,
-        "price": 13.5,
-        "_fulltext": "Toyota Prius 30, 2012/2019 290 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
         "year": 2014,
         "drive": "不明",
         "mileage": "160,000 km",
@@ -10432,13 +10349,13 @@
         "_fulltext": "Toyota Prius 30, 2014/2023 160,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
-        "year": 2012,
+        "year": 2011,
         "drive": "不明",
-        "mileage": "138 km",
+        "mileage": "122 km",
         "color": "不明",
         "import_year": 2026,
-        "price": 19.5,
-        "_fulltext": "Toyota Prius 30, 2012/2026 138 км · Автомат · 1.8 л · Хайбрид"
+        "price": 21.5,
+        "_fulltext": "Toyota Prius 30, 2011/2026 122 км · Автомат · 1.8 л · Хайбрид"
       },
       {
         "year": 2010,
@@ -10466,6 +10383,15 @@
         "import_year": 2018,
         "price": 10.3,
         "_fulltext": "Toyota Prius 30, 2009/2018 300,000 км · Автомат · 1.8 л · Бензин"
+      },
+      {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "180 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 19.5,
+        "_fulltext": "Toyota Prius 30, 2012/2025 180 км · Автомат · 1.8 л · Хайбрид"
       },
       {
         "year": 2010,
@@ -10603,6 +10529,42 @@
         "_fulltext": "Toyota Prius 30, 2011/2025 220,000 км · Автомат · 2.0 л · Хайбрид"
       },
       {
+        "year": 2013,
+        "drive": "不明",
+        "mileage": "125,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 21.0,
+        "_fulltext": "Toyota Prius 30, 2013/2025 125,000 км · Автомат · 1.8 л · Хайбрид"
+      },
+      {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "11 km",
+        "color": "不明",
+        "import_year": 2022,
+        "price": 17.9,
+        "_fulltext": "Toyota Prius 30, 2012/2022 11 км · Автомат · 1.8 л · Хайбрид"
+      },
+      {
+        "year": 2010,
+        "drive": "不明",
+        "mileage": "333,000 km",
+        "color": "不明",
+        "import_year": 2017,
+        "price": 10.0,
+        "_fulltext": "Toyota Prius 30, 2010/2017 333,000 км · Автомат · 1.3 л · Хайбрид"
+      },
+      {
+        "year": 2014,
+        "drive": "不明",
+        "mileage": "270,000 km",
+        "color": "不明",
+        "import_year": 2023,
+        "price": 18.0,
+        "_fulltext": "Toyota Prius 30, 2014/2023 270,000 км · Автомат · Цахилгаан · Хайбрид"
+      },
+      {
         "year": 2010,
         "drive": "不明",
         "mileage": "192,000 km",
@@ -10682,24 +10644,6 @@
         "import_year": 2024,
         "price": 20.0,
         "_fulltext": "Toyota Prius 30, 2015/2024 140,000 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
-        "year": 2014,
-        "drive": "不明",
-        "mileage": "205 km",
-        "color": "不明",
-        "import_year": 2023,
-        "price": 18.0,
-        "_fulltext": "Toyota Prius 30, 2014/2023 205 км · Автомат · 1.5 л · Бензин"
-      },
-      {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "174,956 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 20.0,
-        "_fulltext": "Toyota Prius 30, 2012/2025 174,956 км · Автомат · 1.8 л · Бензин"
       },
       {
         "year": 2010,
@@ -10790,6 +10734,15 @@
         "import_year": 2026,
         "price": 21.3,
         "_fulltext": "Toyota Prius 30, 2015/2026 151,000 км · Автомат · 1.8 л · Хайбрид"
+      },
+      {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "222,000 km",
+        "color": "不明",
+        "import_year": 2020,
+        "price": 13.5,
+        "_fulltext": "Toyota Prius 30, 2012/2020 222,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
         "year": 2013,
@@ -10927,15 +10880,6 @@
         "_fulltext": "Toyota Prius 30, 2012/2022 261,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "11 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 17.9,
-        "_fulltext": "Toyota Prius 30, 2012/2022 11 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
         "year": 2014,
         "drive": "不明",
         "mileage": "164,000 km",
@@ -11024,15 +10968,6 @@
         "import_year": 2026,
         "price": 20.5,
         "_fulltext": "Toyota Prius 30, 2013/2026 145,000 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
-        "year": 2013,
-        "drive": "不明",
-        "mileage": "920,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 21.0,
-        "_fulltext": "Toyota Prius 30, 2013/2026 920,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
         "year": 2012,
@@ -11197,6 +11132,15 @@
         "_fulltext": "Toyota Prius 30, 2012/2021 210,000 км · Автомат · 1.5 л · Хайбрид"
       },
       {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "167,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 20.0,
+        "_fulltext": "Toyota Prius 30, 2012/2025 167,000 км · Автомат · 1.8 л · Хайбрид"
+      },
+      {
         "year": 2009,
         "drive": "不明",
         "mileage": "202 km",
@@ -11258,15 +11202,6 @@
         "import_year": 2022,
         "price": 15.8,
         "_fulltext": "Toyota Prius 30, 2013/2022 205,532 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
-        "year": 2010,
-        "drive": "不明",
-        "mileage": "300,000 km",
-        "color": "不明",
-        "import_year": 2016,
-        "price": 10.0,
-        "_fulltext": "Toyota Prius 30, 2010/2016 300,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
         "year": 2012,
@@ -11384,33 +11319,6 @@
         "import_year": 2023,
         "price": 18.0,
         "_fulltext": "Toyota Prius 30, 2012/2023 250,000 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
-        "year": 2013,
-        "drive": "不明",
-        "mileage": "200,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 13.8,
-        "_fulltext": "Toyota Prius 30, 2013/2021 200,000 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "207 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 20.3,
-        "_fulltext": "Toyota Prius 30, 2012/2025 207 км · Автомат · 1.5 л · Бензин"
-      },
-      {
-        "year": 2011,
-        "drive": "不明",
-        "mileage": "200,000 km",
-        "color": "不明",
-        "import_year": 2023,
-        "price": 15.5,
-        "_fulltext": "Toyota Prius 30, 2011/2023 200,000 км · Автомат · 1.8 л · Бензин"
       }
     ],
     "toyota|prius-50": [
@@ -11492,6 +11400,26 @@
         "import_year": 2026,
         "price": 33.0,
         "_fulltext": "Toyota Prius 51, 2016/2026 134,300 км · Автомат · 1.8 л · Хайбрид",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2016,
+        "drive": "2WD",
+        "mileage": "250,000 km",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 26.5,
+        "_fulltext": "Toyota Prius 51, 2016/2024 250,000 км · Автомат · 1.8 л · Хайбрид",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2016,
+        "drive": "2WD",
+        "mileage": "156,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 28.8,
+        "_fulltext": "Toyota Prius 51, 2016/2025 156,000 км · Автомат · 1.8 л · Хайбрид",
         "wheel": "RHD"
       },
       {
@@ -11685,16 +11613,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2016,
-        "drive": "2WD",
-        "mileage": "280,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 26.5,
-        "_fulltext": "Toyota Prius 51, 2016/2025 280,000 км · Автомат · 1.8 л · Хайбрид",
-        "wheel": "RHD"
-      },
-      {
         "year": 2017,
         "drive": "2WD",
         "mileage": "149,000 km",
@@ -11823,16 +11741,6 @@
         "price": 24.0,
         "_fulltext": "Toyota Prius 51, 2016/2023 216,000 км · Автомат · 1.8 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2018,
-        "drive": "2WD",
-        "mileage": "152,555 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 31.5,
-        "_fulltext": "Toyota Prius 51, 2018/2026 152,555 км · Автомат · 1.8 л · Хайбрид",
-        "wheel": "RHD"
       },
       {
         "year": 2019,
@@ -12073,26 +11981,6 @@
         "price": 28.5,
         "_fulltext": "Toyota Prius 51, 2018/2024 2,680,000 км · Автомат · 1.8 л · Хайбрид",
         "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "2WD",
-        "mileage": "200,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 28.5,
-        "_fulltext": "Toyota Prius 51, 2016/2024 200,000 км · Автомат · 1.8 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2019,
-        "drive": "2WD",
-        "mileage": "164,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 31.0,
-        "_fulltext": "Toyota Prius 51, 2019/2025 164,000 км · Автомат · 1.8 л · Хайбрид",
-        "wheel": "RHD"
       }
     ],
     "toyota|prius-60": [
@@ -12232,6 +12120,15 @@
         "_fulltext": "Toyota Prius 40, 2014/2023 165,500 км · Автомат · 1.8 л · Хайбрид"
       },
       {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "161,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 26.8,
+        "_fulltext": "Toyota Prius 40, 2012/2026 161,000 км · Автомат · 1.8 л · Хайбрид"
+      },
+      {
         "year": 2013,
         "drive": "不明",
         "mileage": "270,000 km",
@@ -12239,15 +12136,6 @@
         "import_year": 2025,
         "price": 20.0,
         "_fulltext": "Toyota Prius 40, 2013/2025 270,000 км · Автомат · 1.8 л · Бензин"
-      },
-      {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "195,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 26.8,
-        "_fulltext": "Toyota Prius 40, 2012/2026 195,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
         "year": 2012,
@@ -12810,6 +12698,15 @@
     ],
     "toyota|aqua": [
       {
+        "year": 2015,
+        "drive": "不明",
+        "mileage": "150,000 km",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 13.5,
+        "_fulltext": "Toyota Aqua, 2015/2024 150,000 км · Автомат · 1.5 л · Хайбрид"
+      },
+      {
         "year": 2013,
         "drive": "不明",
         "mileage": "97,000 km",
@@ -12842,8 +12739,8 @@
         "mileage": "190,000 km",
         "color": "不明",
         "import_year": 2020,
-        "price": 12.5,
-        "_fulltext": "Toyota Aqua, 2015/2020 190,000 км · Автомат · 1.8 л · Хайбрид"
+        "price": 11.5,
+        "_fulltext": "Toyota Aqua, 2015/2020 190,000 км · Автомат · 1.5 л · Хайбрид"
       },
       {
         "year": 2015,
@@ -13017,6 +12914,15 @@
         "_fulltext": "Toyota Aqua, 2016/2026 139,830 км · Автомат · 1.5 л · Хайбрид"
       },
       {
+        "year": 2015,
+        "drive": "不明",
+        "mileage": "230,000 km",
+        "color": "不明",
+        "import_year": 2021,
+        "price": 12.5,
+        "_fulltext": "Toyota Aqua, 2015/2021 230,000 км · Автомат · 1.5 л · Хайбрид"
+      },
+      {
         "year": 2016,
         "drive": "不明",
         "mileage": "160,000 km",
@@ -13024,6 +12930,24 @@
         "import_year": 2023,
         "price": 14.0,
         "_fulltext": "Toyota Aqua, 2016/2023 160,000 км · Автомат · 1.5 л · Бензин"
+      },
+      {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "200,000 km",
+        "color": "不明",
+        "import_year": 2021,
+        "price": 11.8,
+        "_fulltext": "Toyota Aqua, 2012/2021 200,000 км · Автомат · 1.5 л · Хайбрид"
+      },
+      {
+        "year": 2017,
+        "drive": "不明",
+        "mileage": "260,000 km",
+        "color": "不明",
+        "import_year": 2023,
+        "price": 11.8,
+        "_fulltext": "Toyota Aqua, 2017/2023 260,000 км · Автомат · 1.5 л · Хайбрид"
       },
       {
         "year": 2014,
@@ -13161,15 +13085,6 @@
         "_fulltext": "Toyota Aqua, 2016/2025 148,000 км · Автомат · 1.5 л · Хайбрид"
       },
       {
-        "year": 2015,
-        "drive": "不明",
-        "mileage": "280 km",
-        "color": "不明",
-        "import_year": 2023,
-        "price": 11.5,
-        "_fulltext": "Toyota Aqua, 2015/2023 280 км · Автомат · 1.5 л · Хайбрид"
-      },
-      {
         "year": 2014,
         "drive": "不明",
         "mileage": "123,456 km",
@@ -13193,7 +13108,7 @@
         "mileage": "110 km",
         "color": "不明",
         "import_year": 2023,
-        "price": 13.0,
+        "price": 14.0,
         "_fulltext": "Toyota Aqua, 2017/2023 110 км · Автомат · 1.5 л · Бензин"
       },
       {
@@ -13312,15 +13227,6 @@
         "import_year": 2020,
         "price": 7.8,
         "_fulltext": "Toyota Aqua, 2014/2020 210 км · Автомат · 0.4 л · Бензин"
-      },
-      {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "200,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 11.8,
-        "_fulltext": "Toyota Aqua, 2012/2021 200,000 км · Автомат · 1.5 л · Хайбрид"
       },
       {
         "year": 2014,
@@ -13883,6 +13789,33 @@
     ],
     "toyota|rav4-50": [
       {
+        "year": 2019,
+        "drive": "4WD",
+        "mileage": "115,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 67.5,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2019,
+        "drive": "4WD",
+        "mileage": "78,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 66.5,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2020,
+        "drive": "4WD",
+        "mileage": "90,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 64.5,
+        "wheel": "RHD"
+      },
+      {
         "year": 2022,
         "drive": "4WD",
         "mileage": "27,000 km",
@@ -13907,33 +13840,6 @@
         "color": "不明",
         "import_year": 2023,
         "price": 48.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "153,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 67.5,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2020,
-        "drive": "4WD",
-        "mileage": "90,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 64.5,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "78,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 66.5,
         "wheel": "RHD"
       },
       {
@@ -14056,6 +13962,15 @@
       {
         "year": 2019,
         "drive": "4WD",
+        "mileage": "108,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 67.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2019,
+        "drive": "4WD",
         "mileage": "178,500 km",
         "color": "不明",
         "import_year": 2025,
@@ -14078,15 +13993,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 58.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "105,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 67.0,
         "wheel": "RHD"
       },
       {
@@ -14151,6 +14057,15 @@
         "import_year": 2026,
         "price": 138.0,
         "wheel": "LHD"
+      },
+      {
+        "year": 2020,
+        "drive": "4WD",
+        "mileage": "1,480,000 km",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 61.0,
+        "wheel": "RHD"
       },
       {
         "year": 2020,
@@ -14358,15 +14273,6 @@
         "import_year": 2025,
         "price": 72.5,
         "wheel": "RHD"
-      },
-      {
-        "year": 2021,
-        "drive": "2WD",
-        "mileage": "31,206 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 70.0,
-        "wheel": "LHD"
       },
       {
         "year": 2020,
@@ -15205,6 +15111,22 @@
       {
         "year": 2014,
         "drive": "不明",
+        "mileage": "237,000 km",
+        "color": "不明",
+        "import_year": 2023,
+        "price": 25.5
+      },
+      {
+        "year": 2012,
+        "drive": "不明",
+        "mileage": "200,000 km",
+        "color": "不明",
+        "import_year": 2021,
+        "price": 21.0
+      },
+      {
+        "year": 2014,
+        "drive": "不明",
         "mileage": "91,000 km",
         "color": "不明",
         "import_year": 2026,
@@ -15349,14 +15271,6 @@
       {
         "year": 2012,
         "drive": "不明",
-        "mileage": "200,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 21.0
-      },
-      {
-        "year": 2012,
-        "drive": "不明",
         "mileage": "113,585 km",
         "color": "不明",
         "import_year": 2026,
@@ -15425,14 +15339,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 28.8
-      },
-      {
-        "year": 2014,
-        "drive": "不明",
-        "mileage": "211,000 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 25.5
       },
       {
         "year": 2012,
@@ -15973,6 +15879,22 @@
         "price": 46.0
       },
       {
+        "year": 2025,
+        "drive": "不明",
+        "mileage": "10,910 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 76.0
+      },
+      {
+        "year": 2019,
+        "drive": "不明",
+        "mileage": "156,653 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 44.0
+      },
+      {
         "year": 2017,
         "drive": "不明",
         "mileage": "50,000 km",
@@ -16019,22 +15941,6 @@
         "color": "不明",
         "import_year": 2025,
         "price": 42.0
-      },
-      {
-        "year": 2025,
-        "drive": "不明",
-        "mileage": "10,910 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 76.0
-      },
-      {
-        "year": 2019,
-        "drive": "不明",
-        "mileage": "156,653 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 44.0
       },
       {
         "year": 2020,
@@ -16637,6 +16543,16 @@
         "wheel": "RHD"
       },
       {
+        "year": 2007,
+        "drive": "4WD",
+        "mileage": "100,000 km",
+        "color": "不明",
+        "import_year": 2017,
+        "price": 7.9,
+        "_fulltext": "Toyota Hiace, 2007/2017 100,000 км · Автомат · 3.0 л · Дизель",
+        "wheel": "RHD"
+      },
+      {
         "year": 2009,
         "drive": "4WD",
         "mileage": "200,000 km",
@@ -17055,29 +16971,19 @@
         "price": 25.0,
         "_fulltext": "Toyota Hiace, 2012/2018 190,000 км · Автомат · 2.7 л · Бензин",
         "wheel": "RHD"
-      },
-      {
-        "year": 2010,
-        "drive": "4WD",
-        "mileage": "270,000 km",
-        "color": "不明",
-        "import_year": 2019,
-        "price": 17.0,
-        "_fulltext": "Toyota Hiace, 2010/2019 270,000 км · Автомат · 3.0 л · Дизель",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2009,
-        "drive": "4WD",
-        "mileage": "278,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 30.0,
-        "_fulltext": "Toyota Hiace, 2009/2025 278,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
       }
     ],
     "toyota|highlander": [
+      {
+        "year": 2022,
+        "drive": "4WD",
+        "mileage": "34,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 100.0,
+        "_fulltext": "Toyota Highlander, 2022/2025 34,000 км · Автомат · 2.4 л · Хайбрид",
+        "wheel": "LHD"
+      },
       {
         "year": 2021,
         "drive": "4WD",
@@ -17357,16 +17263,6 @@
         "price": 50.0,
         "_fulltext": "Toyota Highlander, 2018/2021 2 км · Автомат · 3.5 л · Бензин",
         "wheel": "RHD"
-      },
-      {
-        "year": 2022,
-        "drive": "4WD",
-        "mileage": "32,800 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 110.0,
-        "_fulltext": "Toyota Highlander, 2022/2025 32,800 км · Автомат · 2.2 л · Хайбрид",
-        "wheel": "LHD"
       }
     ],
     "toyota|fortuner": [
@@ -17382,6 +17278,16 @@
       }
     ],
     "toyota|hilux": [
+      {
+        "year": 2022,
+        "drive": "4WD",
+        "mileage": "29,000 km",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 78.0,
+        "_fulltext": "Toyota Hilux, 2022/2024 29,000 км · Механик · 2.8 л · Дизель",
+        "wheel": "RHD"
+      },
       {
         "year": 2018,
         "drive": "4WD",
@@ -17400,16 +17306,6 @@
         "import_year": 2026,
         "price": 58.0,
         "_fulltext": "Toyota Hilux, 2017/2026 105,000 км · Автомат · 2.7 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2022,
-        "drive": "4WD",
-        "mileage": "29,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 78.0,
-        "_fulltext": "Toyota Hilux, 2022/2024 29,000 км · Механик · 2.8 л · Дизель",
         "wheel": "RHD"
       },
       {
@@ -17729,6 +17625,16 @@
       {
         "year": 2017,
         "drive": "4WD",
+        "mileage": "124,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 33.5,
+        "_fulltext": "Nissan X-Trail, 2017/2026 124,000 км · Автомат · 2.0 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2017,
+        "drive": "4WD",
         "mileage": "130,000 km",
         "color": "不明",
         "import_year": 2026,
@@ -17744,16 +17650,6 @@
         "import_year": 2026,
         "price": 35.0,
         "_fulltext": "Nissan X-Trail, 2018/2026 150,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2017,
-        "drive": "4WD",
-        "mileage": "124,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 33.5,
-        "_fulltext": "Nissan X-Trail, 2017/2026 124,000 км · Автомат · 2.0 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -17797,6 +17693,16 @@
         "wheel": "RHD"
       },
       {
+        "year": 2016,
+        "drive": "4WD",
+        "mileage": "177,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 36.5,
+        "_fulltext": "Nissan X-Trail, 2016/2026 177,000 км · Автомат · 2.0 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
         "year": 2018,
         "drive": "4WD",
         "mileage": "128,800 km",
@@ -17834,16 +17740,6 @@
         "import_year": 2026,
         "price": 32.0,
         "_fulltext": "Nissan X-Trail, 2017/2026 145,000 км · Автомат · 2.0 л · Хайбрид",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "177,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 36.5,
-        "_fulltext": "Nissan X-Trail, 2016/2026 177,000 км · Автомат · 2.0 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -18413,6 +18309,16 @@
         "wheel": "LHD"
       },
       {
+        "year": 2015,
+        "drive": "4WD",
+        "mileage": "170,000 km",
+        "color": "不明",
+        "import_year": 2015,
+        "price": 68.0,
+        "_fulltext": "Nissan Patrol, 2015/2015 170,000 км · Автомат · 5.6 л · Бензин",
+        "wheel": "LHD"
+      },
+      {
         "year": 2025,
         "drive": "4WD",
         "mileage": "22,000 km",
@@ -18615,16 +18521,6 @@
         "price": 19.0,
         "_fulltext": "Nissan Serena, 2017/2024 157,656 км · Автомат · 2.0 л · Бензин",
         "wheel": "RHD"
-      },
-      {
-        "year": 2013,
-        "drive": "2WD",
-        "mileage": "204,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 17.3,
-        "_fulltext": "Nissan Serena, 2013/2024 204,000 км · Автомат · 1.9 л · Хайбрид",
-        "wheel": "RHD"
       }
     ],
     "mitsubishi|pajero-v60": [
@@ -18729,16 +18625,6 @@
         "price": 69.0,
         "_fulltext": "Mitsubishi Pajero, 2017/2024 145,800 км · Автомат · 2.4 л · Дизель",
         "wheel": "RHD"
-      },
-      {
-        "year": 2009,
-        "drive": "4WD",
-        "mileage": "115,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 43.5,
-        "_fulltext": "Mitsubishi Pajero, 2009/2025 115,000 км · Механик · 3.0 л · Бензин",
-        "wheel": "RHD"
       }
     ],
     "mitsubishi|outlander-gg": [
@@ -18790,46 +18676,6 @@
         "import_year": 2019,
         "price": 11.0,
         "_fulltext": "Mitsubishi Outlander, 2009/2019 Автомат · 2.4 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2009,
-        "drive": "4WD",
-        "mileage": "17 km",
-        "color": "不明",
-        "import_year": 2019,
-        "price": 14.0,
-        "_fulltext": "Mitsubishi Outlander, 2009/2019 17 км · Автомат · 1.9 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2012,
-        "drive": "4WD",
-        "mileage": "200,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 14.0,
-        "_fulltext": "Mitsubishi Outlander, 2012/2021 200,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2012,
-        "drive": "4WD",
-        "mileage": "240,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 23.0,
-        "_fulltext": "Mitsubishi Outlander, 2012/2021 240,000 км · Автомат · 2.4 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2010,
-        "drive": "2WD",
-        "mileage": "200 km",
-        "color": "不明",
-        "import_year": 2020,
-        "price": 12.0,
-        "_fulltext": "Mitsubishi Outlander, 2010/2020 200 км · Автомат · 2.0 л · Бензин",
         "wheel": "RHD"
       }
     ],
@@ -18942,36 +18788,6 @@
         "import_year": 2026,
         "price": 64.0,
         "_fulltext": "Mitsubishi Outlander, 2023/2026 198,000 км · Автомат · 2.4 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2012,
-        "drive": "4WD",
-        "mileage": "200,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 14.0,
-        "_fulltext": "Mitsubishi Outlander, 2012/2021 200,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2012,
-        "drive": "4WD",
-        "mileage": "240,000 km",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 23.0,
-        "_fulltext": "Mitsubishi Outlander, 2012/2021 240,000 км · Автомат · 2.4 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "127 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 35.0,
-        "_fulltext": "Mitsubishi Outlander, 2019/2024 127 км · Автомат · 2.4 л · Бензин",
         "wheel": "RHD"
       }
     ],
@@ -19641,16 +19457,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2017,
-        "drive": "4WD",
-        "mileage": "165,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 38.0,
-        "_fulltext": "Mitsubishi Delica, 2017/2026 165,000 км · Автомат · 2.4 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
         "year": 2012,
         "drive": "2WD",
         "mileage": "128,000 km",
@@ -19849,19 +19655,19 @@
         "price": 18.0,
         "_fulltext": "Mitsubishi Delica, 2013/2023 180,000 км · Автомат · 2.3 л · Бензин",
         "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "132,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 28.0,
-        "_fulltext": "Mitsubishi Delica, 2016/2024 132,000 км · Автомат · 2.4 л · Бензин",
-        "wheel": "RHD"
       }
     ],
     "mitsubishi|l200": [
+      {
+        "year": 2011,
+        "drive": "4WD",
+        "mileage": "74,000 km",
+        "color": "不明",
+        "import_year": 2011,
+        "price": 33.0,
+        "_fulltext": "Mitsubishi L200, 2011/2011 74,000 км · Механик · 2.5 л · Бензин",
+        "wheel": "LHD"
+      },
       {
         "year": 2012,
         "drive": "4WD",
@@ -20129,16 +19935,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2013,
-        "drive": "4WD",
-        "mileage": "254,000 km",
-        "color": "不明",
-        "import_year": 2023,
-        "price": 20.0,
-        "_fulltext": "Subaru Forester, 2013/2023 254,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
         "year": 2019,
         "drive": "4WD",
         "mileage": "152,000 km",
@@ -20146,6 +19942,16 @@
         "import_year": 2026,
         "price": 46.0,
         "_fulltext": "Subaru Forester, 2019/2026 152,000 км · Автомат · 2.0 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2016,
+        "drive": "4WD",
+        "mileage": "121,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 35.0,
+        "_fulltext": "Subaru Forester, 2016/2026 121,000 км · Автомат · 2.0 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -20206,16 +20012,6 @@
         "import_year": 2025,
         "price": 37.0,
         "_fulltext": "Subaru Forester, 2016/2025 119,573 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "163,373 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 35.0,
-        "_fulltext": "Subaru Forester, 2016/2025 163,373 км · Автомат · 2.0 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -20336,6 +20132,16 @@
         "import_year": 2026,
         "price": 39.8,
         "_fulltext": "Subaru Forester, 2017/2026 147,000 км · Автомат · 2.0 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2013,
+        "drive": "4WD",
+        "mileage": "111,111 km",
+        "color": "不明",
+        "import_year": 2019,
+        "price": 20.0,
+        "_fulltext": "Subaru Forester, 2013/2019 111,111 км · Автомат · 2.5 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -20997,26 +20803,6 @@
         "price": 49.0,
         "_fulltext": "Subaru Forester, 2020/2026 800,000 км · Автомат · 2.4 л · Бензин",
         "wheel": "RHD"
-      },
-      {
-        "year": 2013,
-        "drive": "4WD",
-        "mileage": "150,000 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 26.0,
-        "_fulltext": "Subaru Forester, 2013/2022 150,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2011,
-        "drive": "4WD",
-        "mileage": "190 km",
-        "color": "不明",
-        "import_year": 2023,
-        "price": 23.0,
-        "_fulltext": "Toyota Forester, 2011/2023 190 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
       }
     ],
     "subaru|outback-bs": [
@@ -21309,16 +21095,6 @@
         "price": 42.5,
         "_fulltext": "Subaru Outback, 2016/2026 150,000 км · Автомат · 2.5 л · Бензин",
         "wheel": "RHD"
-      },
-      {
-        "year": 2015,
-        "drive": "4WD",
-        "mileage": "160,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 25.0,
-        "_fulltext": "Subaru Outback, 2015/2025 160,000 км · Автомат · 2.4 л · Бензин",
-        "wheel": "RHD"
       }
     ],
     "suzuki|jimny-jb23": [
@@ -21492,26 +21268,6 @@
         "import_year": 2025,
         "price": 79.0,
         "_fulltext": "Suzuki Jimny, 2025/2025 12,000 км · Автомат · 1.5 л · Бензин",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2024,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 105.0,
-        "_fulltext": "Suzuki Jimny, 2024/2026 Автомат · 1.4 л · Бензин",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2021,
-        "drive": "4WD",
-        "mileage": "57,000 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 57.0,
-        "_fulltext": "Suzuki Jimny, 2021/2022 57,000 км · Автомат · 1.5 л · Бензин",
         "wheel": "LHD"
       }
     ],
@@ -21869,16 +21625,6 @@
         "wheel": "LHD"
       },
       {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2021,
-        "price": 169.0,
-        "_fulltext": "Lexus LX 570, 2016/2021",
-        "wheel": "LHD"
-      },
-      {
         "year": 2014,
         "drive": "4WD",
         "mileage": "不明",
@@ -21886,6 +21632,16 @@
         "import_year": 2014,
         "price": 128.0,
         "_fulltext": "Lexus LX 570, 2014/2014",
+        "wheel": "LHD"
+      },
+      {
+        "year": 2018,
+        "drive": "4WD",
+        "mileage": "不明",
+        "color": "不明",
+        "import_year": 2021,
+        "price": 200.0,
+        "_fulltext": "Lexus LX 570, 2018/2021",
         "wheel": "LHD"
       },
       {
@@ -22116,6 +21872,16 @@
         "import_year": 2012,
         "price": 65.0,
         "_fulltext": "Lexus LX 570, 2010/2012",
+        "wheel": "LHD"
+      },
+      {
+        "year": 2016,
+        "drive": "4WD",
+        "mileage": "不明",
+        "color": "不明",
+        "import_year": 2021,
+        "price": 169.0,
+        "_fulltext": "Lexus LX 570, 2016/2021",
         "wheel": "LHD"
       },
       {
@@ -22627,46 +22393,6 @@
         "price": 57.0,
         "_fulltext": "Lexus LX 570, 2010/2011",
         "wheel": "LHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 258.0,
-        "_fulltext": "Lexus LX 570, 2019/2025",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2019,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2020,
-        "price": 235.0,
-        "_fulltext": "Lexus LX 570, 2019/2020",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2016,
-        "price": 150.0,
-        "_fulltext": "Lexus LX 570, 2016/2016",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2016,
-        "price": 138.0,
-        "_fulltext": "Lexus LX 570, 2016/2016",
-        "wheel": "LHD"
       }
     ],
     "lexus|lx-470": [
@@ -22949,16 +22675,6 @@
         "price": 25.0,
         "_fulltext": "Lexus LX 470, 2001/2008 160,000 км · Автомат · 4.7 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2005,
-        "drive": "4WD",
-        "mileage": "180 km",
-        "color": "不明",
-        "import_year": 2011,
-        "price": 45.0,
-        "_fulltext": "Lexus LX 470, 2005/2011 180 км · Автомат · 4.7 л · Бензин",
-        "wheel": "LHD"
       }
     ],
     "lexus|gx-550": [
@@ -23093,16 +22809,6 @@
         "price": 125.0,
         "_fulltext": "Lexus GX, 2018/2021 78,000 км · Автомат · 4.6 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2014,
-        "drive": "4WD",
-        "mileage": "106,000 km",
-        "color": "不明",
-        "import_year": 2017,
-        "price": 100.0,
-        "_fulltext": "Lexus GX, 2014/2017 106,000 км · Автомат · 4.6 л · Бензин",
-        "wheel": "LHD"
       }
     ],
     "lexus|gx-470": [
@@ -23200,6 +22906,16 @@
       }
     ],
     "lexus|rx-350-al10": [
+      {
+        "year": 2013,
+        "drive": "4WD",
+        "mileage": "133,000 km",
+        "color": "不明",
+        "import_year": 2019,
+        "price": 29.9,
+        "_fulltext": "Lexus RX 350, 2013/2019 133,000 км · Автомат · 3.0 л · Бензин",
+        "wheel": "LHD"
+      },
       {
         "year": 2013,
         "drive": "4WD",
@@ -23881,29 +23597,19 @@
         "price": 75.0,
         "_fulltext": "Lexus RX 350, 2016/2019 124,900 км · Автомат · 3.5 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "150 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 112.0,
-        "_fulltext": "Lexus RX 350, 2016/2025 150 км · Автомат · 3.5 л · Бензин",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "150,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 90.0,
-        "_fulltext": "Lexus RX 350, 2016/2026 150,000 км · Автомат · 3.5 л · Бензин",
-        "wheel": "LHD"
       }
     ],
     "lexus|rx-450h-al10": [
+      {
+        "year": 2013,
+        "drive": "4WD",
+        "mileage": "不明",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 61.5,
+        "_fulltext": "Lexus RX 450, 2013/2026",
+        "wheel": "RHD"
+      },
       {
         "year": 2013,
         "drive": "2WD",
@@ -23945,16 +23651,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2013,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 61.5,
-        "_fulltext": "Lexus RX 450, 2013/2026",
-        "wheel": "RHD"
-      },
-      {
         "year": 2015,
         "drive": "4WD",
         "mileage": "不明",
@@ -23982,16 +23678,6 @@
         "import_year": 2026,
         "price": 68.9,
         "_fulltext": "Lexus RX 450, 2015/2026",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2014,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 58.5,
-        "_fulltext": "Lexus RX 450, 2014/2025",
         "wheel": "RHD"
       },
       {
@@ -24132,6 +23818,16 @@
         "import_year": 2024,
         "price": 45.5,
         "_fulltext": "Lexus RX 450, 2010/2024",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2009,
+        "drive": "4WD",
+        "mileage": "不明",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 48.0,
+        "_fulltext": "Lexus RX 450, 2009/2024",
         "wheel": "RHD"
       },
       {
@@ -24325,16 +24021,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2012,
-        "drive": "2WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 58.5,
-        "_fulltext": "Lexus RX 450, 2012/2026",
-        "wheel": "RHD"
-      },
-      {
         "year": 2011,
         "drive": "2WD",
         "mileage": "不明",
@@ -24485,16 +24171,6 @@
         "wheel": "RHD"
       },
       {
-        "year": 2009,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 48.0,
-        "_fulltext": "Lexus RX 450, 2009/2024",
-        "wheel": "LHD"
-      },
-      {
         "year": 2014,
         "drive": "4WD",
         "mileage": "不明",
@@ -24587,6 +24263,16 @@
     ],
     "lexus|rx-450h-al20": [
       {
+        "year": 2018,
+        "drive": "4WD",
+        "mileage": "不明",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 89.0,
+        "_fulltext": "Lexus RX 450, 2018/2026",
+        "wheel": "RHD"
+      },
+      {
         "year": 2016,
         "drive": "2WD",
         "mileage": "不明",
@@ -24625,16 +24311,6 @@
         "price": 88.0,
         "_fulltext": "Lexus RX 450, 2018/2021",
         "wheel": "LHD"
-      },
-      {
-        "year": 2018,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 89.0,
-        "_fulltext": "Lexus RX 450, 2018/2026",
-        "wheel": "RHD"
       },
       {
         "year": 2021,
@@ -24797,23 +24473,13 @@
         "wheel": "RHD"
       },
       {
-        "year": 2019,
+        "year": 2016,
         "drive": "4WD",
         "mileage": "不明",
         "color": "不明",
         "import_year": 2026,
-        "price": 106.0,
-        "_fulltext": "Lexus RX 450, 2019/2026",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2021,
-        "drive": "2WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 94.0,
-        "_fulltext": "Lexus RX 450, 2021/2026",
+        "price": 89.0,
+        "_fulltext": "Lexus RX 450, 2016/2026",
         "wheel": "RHD"
       },
       {
@@ -24831,9 +24497,29 @@
         "drive": "4WD",
         "mileage": "不明",
         "color": "不明",
+        "import_year": 2025,
+        "price": 82.0,
+        "_fulltext": "Lexus RX 450, 2016/2025",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2019,
+        "drive": "4WD",
+        "mileage": "不明",
+        "color": "不明",
         "import_year": 2026,
-        "price": 89.0,
-        "_fulltext": "Lexus RX 450, 2016/2026",
+        "price": 106.0,
+        "_fulltext": "Lexus RX 450, 2019/2026",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2021,
+        "drive": "2WD",
+        "mileage": "不明",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 94.0,
+        "_fulltext": "Lexus RX 450, 2021/2026",
         "wheel": "RHD"
       },
       {
@@ -24964,16 +24650,6 @@
         "import_year": 2026,
         "price": 89.0,
         "_fulltext": "Lexus RX 450, 2017/2026",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "不明",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 82.0,
-        "_fulltext": "Lexus RX 450, 2016/2025",
         "wheel": "RHD"
       },
       {
@@ -25339,19 +25015,19 @@
       {
         "year": 2017,
         "drive": "2WD",
-        "mileage": "50,000 km",
+        "mileage": "118,000 km",
         "color": "不明",
         "import_year": 2026,
-        "price": 56.0,
+        "price": 63.8,
         "wheel": "RHD"
       },
       {
         "year": 2017,
         "drive": "2WD",
-        "mileage": "118,000 km",
+        "mileage": "50,000 km",
         "color": "不明",
         "import_year": 2026,
-        "price": 63.8,
+        "price": 56.0,
         "wheel": "RHD"
       },
       {
@@ -25551,15 +25227,6 @@
         "import_year": 2022,
         "price": 50.0,
         "wheel": "RHD"
-      },
-      {
-        "year": 2015,
-        "drive": "4WD",
-        "mileage": "141,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 68.0,
-        "wheel": "RHD"
       }
     ],
     "lexus|nx-300h-az10": [
@@ -25726,6 +25393,15 @@
         "wheel": "RHD"
       },
       {
+        "year": 2014,
+        "drive": "2WD",
+        "mileage": "120,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 56.5,
+        "wheel": "RHD"
+      },
+      {
         "year": 2015,
         "drive": "2WD",
         "mileage": "141,000 km",
@@ -25777,15 +25453,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 70.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2014,
-        "drive": "2WD",
-        "mileage": "120,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 56.5,
         "wheel": "RHD"
       },
       {
@@ -27344,6 +27011,15 @@
     "lexus|ls-500h": [
       {
         "year": 2017,
+        "drive": "2WD",
+        "mileage": "170,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 78.0,
+        "wheel": "RHD"
+      },
+      {
+        "year": 2017,
         "drive": "4WD",
         "mileage": "88,000 km",
         "color": "不明",
@@ -27358,15 +27034,6 @@
         "color": "不明",
         "import_year": 2026,
         "price": 76.0,
-        "wheel": "RHD"
-      },
-      {
-        "year": 2017,
-        "drive": "2WD",
-        "mileage": "170,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 78.0,
         "wheel": "RHD"
       },
       {
@@ -27563,15 +27230,6 @@
         "_fulltext": "Lexus CT, 2011/2021 240,000 км · Автомат · 1.8 л · Хайбрид"
       },
       {
-        "year": 2013,
-        "drive": "不明",
-        "mileage": "140,000 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 22.0,
-        "_fulltext": "Lexus CT, 2013/2022 140,000 км · Автомат · 1.8 л · Бензин"
-      },
-      {
         "year": 2011,
         "drive": "不明",
         "mileage": "176,000 km",
@@ -27696,18 +27354,18 @@
         "import_year": 2026,
         "price": 24.0,
         "_fulltext": "Lexus CT, 2011/2026 89,000 км · Автомат · 1.8 л · Хайбрид"
-      },
-      {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "280,000 km",
-        "color": "不明",
-        "import_year": 2020,
-        "price": 18.0,
-        "_fulltext": "Lexus CT, 2012/2020 280,000 км · Автомат · 1.8 л · Хайбрид"
       }
     ],
     "lexus|hs-250h": [
+      {
+        "year": 2009,
+        "drive": "不明",
+        "mileage": "132,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 28.5,
+        "_fulltext": "Lexus HS, 2009/2026 132,000 км · Автомат · 2.4 л · Хайбрид"
+      },
       {
         "year": 2009,
         "drive": "不明",
@@ -27734,15 +27392,6 @@
         "import_year": 2026,
         "price": 24.5,
         "_fulltext": "Lexus HS, 2011/2026 150,000 км · Автомат · 2.4 л · Хайбрид"
-      },
-      {
-        "year": 2009,
-        "drive": "不明",
-        "mileage": "132,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 28.5,
-        "_fulltext": "Lexus HS, 2009/2026 132,000 км · Автомат · 2.4 л · Хайбрид"
       },
       {
         "year": 2015,
@@ -27781,6 +27430,24 @@
         "_fulltext": "Lexus HS, 2011/2025 150,000 км · Автомат · 2.4 л · Бензин"
       },
       {
+        "year": 2010,
+        "drive": "不明",
+        "mileage": "177,000 km",
+        "color": "不明",
+        "import_year": 2026,
+        "price": 26.4,
+        "_fulltext": "Lexus HS, 2010/2026 177,000 км · Автомат · 2.5 л · Хайбрид"
+      },
+      {
+        "year": 2014,
+        "drive": "不明",
+        "mileage": "148,000 km",
+        "color": "不明",
+        "import_year": 2020,
+        "price": 23.0,
+        "_fulltext": "Lexus HS, 2014/2020 148,000 км · Автомат · 2.4 л · Хайбрид"
+      },
+      {
         "year": 2013,
         "drive": "不明",
         "mileage": "96,000 km",
@@ -27797,15 +27464,6 @@
         "import_year": 2018,
         "price": 17.5,
         "_fulltext": "Lexus HS, 2009/2018 190,000 км · Автомат · 2.5 л · Хайбрид"
-      },
-      {
-        "year": 2010,
-        "drive": "不明",
-        "mileage": "177,000 km",
-        "color": "不明",
-        "import_year": 2026,
-        "price": 26.4,
-        "_fulltext": "Lexus HS, 2010/2026 177,000 км · Автомат · 2.5 л · Хайбрид"
       },
       {
         "year": 2014,
@@ -27914,6 +27572,15 @@
         "import_year": 2026,
         "price": 41.5,
         "_fulltext": "Lexus HS, 2013/2026 185,000 км · Автомат · 1.8 л · Хайбрид"
+      },
+      {
+        "year": 2011,
+        "drive": "不明",
+        "mileage": "143,000 km",
+        "color": "不明",
+        "import_year": 2022,
+        "price": 18.5,
+        "_fulltext": "Lexus HS, 2011/2022 143,000 км · Автомат · 2.5 л · Хайбрид"
       },
       {
         "year": 2014,
@@ -28688,42 +28355,6 @@
         "import_year": 2022,
         "price": 24.0,
         "_fulltext": "Lexus HS, 2012/2022 1,200,000 км · Автомат · 2.4 л · Хайбрид"
-      },
-      {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "195,942 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 27.0,
-        "_fulltext": "Lexus HS, 2012/2022 195,942 км · Автомат · 2.4 л · Бензин"
-      },
-      {
-        "year": 2012,
-        "drive": "不明",
-        "mileage": "121,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 29.9,
-        "_fulltext": "Lexus HS, 2012/2025 121,000 км · Автомат · 2.4 л · Хайбрид"
-      },
-      {
-        "year": 2018,
-        "drive": "不明",
-        "mileage": "100,100 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 41.3,
-        "_fulltext": "Lexus HS, 2018/2025 100,100 км · Автомат · 2.4 л · Хайбрид"
-      },
-      {
-        "year": 2009,
-        "drive": "不明",
-        "mileage": "2 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 20.5,
-        "_fulltext": "Lexus HS, 2009/2024 2 км · Автомат · 2.5 л · Бензин"
       }
     ],
     "hyundai|santa-fe-tm": [
@@ -28862,16 +28493,6 @@
         "price": 4.5,
         "_fulltext": "Kia Sportage, 2008/2009 122,834 км · Автомат · 2.5 л · Дизель",
         "wheel": "LHD"
-      },
-      {
-        "year": 2011,
-        "drive": "2WD",
-        "mileage": "300,000 km",
-        "color": "不明",
-        "import_year": 2019,
-        "price": 14.0,
-        "_fulltext": "Kia Sportage, 2011/2019 300,000 км · Автомат · 2.0 л · Дизель",
-        "wheel": "LHD"
       }
     ],
     "bmw|x5-e70": [
@@ -28949,16 +28570,6 @@
         "import_year": 2015,
         "price": 33.0,
         "_fulltext": "BMW X3, 2013/2015 100,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2011,
-        "drive": "4WD",
-        "mileage": "50,000 km",
-        "color": "不明",
-        "import_year": 2012,
-        "price": 15.0,
-        "_fulltext": "BMW X3, 2011/2012 50,000 км · Автомат · 3.0 л · Бензин",
         "wheel": "LHD"
       }
     ],
@@ -29320,6 +28931,16 @@
     ],
     "mercedes-benz|g-class-w463": [
       {
+        "year": 2020,
+        "drive": "4WD",
+        "mileage": "70,000 km",
+        "color": "不明",
+        "import_year": 2025,
+        "price": 360.0,
+        "_fulltext": "Mercedes-Benz G-Class, 2020/2025 70,000 км · Автомат · 4.0 л · Бензин",
+        "wheel": "LHD"
+      },
+      {
         "year": 2019,
         "drive": "4WD",
         "mileage": "73,000 km",
@@ -29337,16 +28958,6 @@
         "import_year": 2022,
         "price": 430.0,
         "_fulltext": "Mercedes-Benz G-Class, 2022/2022 40,000 км · Автомат · 4.0 л · Бензин",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2020,
-        "drive": "4WD",
-        "mileage": "70,000 km",
-        "color": "不明",
-        "import_year": 2025,
-        "price": 360.0,
-        "_fulltext": "Mercedes-Benz G-Class, 2020/2025 70,000 км · Автомат · 4.0 л · Бензин",
         "wheel": "LHD"
       },
       {
@@ -29974,36 +29585,6 @@
         "price": 20.0,
         "_fulltext": "Mercedes-Benz E-Class, 2010/2018 100,000 км · Автомат · 3.5 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2014,
-        "drive": "4WD",
-        "mileage": "100,000 km",
-        "color": "不明",
-        "import_year": 2022,
-        "price": 31.0,
-        "_fulltext": "Mercedes-Benz E-Class, 2014/2022 100,000 км · Автомат · 3.5 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2014,
-        "drive": "2WD",
-        "mileage": "130,000 km",
-        "color": "不明",
-        "import_year": 2020,
-        "price": 50.0,
-        "_fulltext": "Mercedes-Benz E-Class, 2014/2020 130,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "1,200,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 46.0,
-        "_fulltext": "Mercedes-Benz E-Class, 2016/2024 1,200,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
       }
     ],
     "mercedes-benz|e-class-w213": [
@@ -30466,16 +30047,6 @@
         "price": 72.0,
         "_fulltext": "Mercedes-Benz E-Class, 2018/2026 90 км · Автомат · 2.0 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "1,200,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 46.0,
-        "_fulltext": "Mercedes-Benz E-Class, 2016/2024 1,200,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "RHD"
       }
     ],
     "mercedes-benz|c-class-w205": [
@@ -30688,16 +30259,6 @@
         "price": 58.0,
         "_fulltext": "Mercedes-Benz C-Class, 2017/2026 60,000 км · Автомат · 2.0 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2015,
-        "drive": "2WD",
-        "mileage": "150,000 km",
-        "color": "不明",
-        "import_year": 2024,
-        "price": 50.0,
-        "_fulltext": "Mercedes-Benz C-Class, 2015/2024 150,000 км · Автомат · 2.0 л · Бензин",
-        "wheel": "LHD"
       }
     ],
     "mercedes-benz|c-class-w206": [
@@ -30721,6 +30282,16 @@
         "import_year": 2018,
         "price": 36.0,
         "_fulltext": "Mercedes-Benz S-Class, 2011/2018 135,000 км · Автомат · 3.4 л · Хайбрид",
+        "wheel": "LHD"
+      },
+      {
+        "year": 2013,
+        "drive": "2WD",
+        "mileage": "135,000 km",
+        "color": "不明",
+        "import_year": 2022,
+        "price": 85.0,
+        "_fulltext": "Mercedes-Benz S-Class, 2013/2022 135,000 км · Автомат · 4.7 л · Бензин",
         "wheel": "LHD"
       },
       {
@@ -31169,6 +30740,16 @@
         "wheel": "LHD"
       },
       {
+        "year": 2018,
+        "drive": "4WD",
+        "mileage": "85,000 km",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 60.0,
+        "_fulltext": "Land Rover Range Rover, 2018/2024 85,000 км · Автомат · 2.2 л · Дизель",
+        "wheel": "RHD"
+      },
+      {
         "year": 2013,
         "drive": "4WD",
         "mileage": "120,000 km",
@@ -31226,16 +30807,6 @@
         "import_year": 2024,
         "price": 100.0,
         "_fulltext": "Land Rover Range Rover, 2019/2024 60,000 км · Автомат · 3.0 л · Бензин",
-        "wheel": "LHD"
-      },
-      {
-        "year": 2015,
-        "drive": "4WD",
-        "mileage": "120,000 km",
-        "color": "不明",
-        "import_year": 2016,
-        "price": 78.0,
-        "_fulltext": "Land Rover Range Rover, 2015/2016 120,000 км · Автомат · 3.0 л · Бензин",
         "wheel": "LHD"
       },
       {
@@ -31884,16 +31455,6 @@
         "price": 38.0,
         "_fulltext": "Audi Q5, 2014/2024 120,850 км · Автомат · 2.0 л · Бензин",
         "wheel": "RHD"
-      },
-      {
-        "year": 2010,
-        "drive": "4WD",
-        "mileage": "127,000 km",
-        "color": "不明",
-        "import_year": 2011,
-        "price": 29.0,
-        "_fulltext": "Audi Q5, 2010/2011 127,000 км · Автомат · 3.2 л · Бензин",
-        "wheel": "LHD"
       }
     ],
     "audi|q5-fy": [
@@ -32045,6 +31606,16 @@
         "import_year": 2025,
         "price": 40.0,
         "_fulltext": "Mazda CX, 2017/2025 86,000 км · Автомат · 2.5 л · Бензин",
+        "wheel": "RHD"
+      },
+      {
+        "year": 2019,
+        "drive": "4WD",
+        "mileage": "65,000 km",
+        "color": "不明",
+        "import_year": 2024,
+        "price": 40.0,
+        "_fulltext": "Mazda CX, 2019/2024 65,000 км · Автомат · 2.5 л · Бензин",
         "wheel": "RHD"
       },
       {
@@ -32688,16 +32259,6 @@
         "price": 47.0,
         "_fulltext": "Ford Explorer, 2016/2024 11,111 км · Автомат · 2.3 л · Бензин",
         "wheel": "LHD"
-      },
-      {
-        "year": 2010,
-        "drive": "4WD",
-        "mileage": "100,000 km",
-        "color": "不明",
-        "import_year": 2019,
-        "price": 30.0,
-        "_fulltext": "Ford Explorer, 2010/2019 100,000 км · Автомат · 4.0 л · Бензин",
-        "wheel": "LHD"
       }
     ],
     "ford|explorer-u625": [
@@ -33028,16 +32589,6 @@
         "wheel": "LHD"
       },
       {
-        "year": 2022,
-        "drive": "4WD",
-        "mileage": "81,000 km",
-        "color": "不明",
-        "import_year": 2023,
-        "price": 73.0,
-        "_fulltext": "Ford Ranger, 2022/2023 81,000 км · Автомат · 3.0 л · Дизель",
-        "wheel": "RHD"
-      },
-      {
         "year": 2023,
         "drive": "4WD",
         "mileage": "64,660 km",
@@ -33235,16 +32786,6 @@
         "import_year": 2025,
         "price": 95.0,
         "_fulltext": "Ford Ranger, 2022/2025 98,000 км · Автомат · 2.0 л · Дизель",
-        "wheel": "RHD"
-      },
-      {
-        "year": 2016,
-        "drive": "4WD",
-        "mileage": "222,000 km",
-        "color": "不明",
-        "import_year": 2023,
-        "price": 55.0,
-        "_fulltext": "Ford Ranger, 2016/2023 222,000 км · Автомат · 3.3 л · Дизель",
         "wheel": "RHD"
       }
     ],
