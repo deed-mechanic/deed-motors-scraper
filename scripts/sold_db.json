@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-25 10:11",
+ "updated_at": "2026-12-27 00:31",
  "data": {
+  "bmw|x6-g06": {
+   "last_seen": "2026-12-25",
+   "gone_since": "2026-12-27",
+   "n": 1,
+   "records": [
+    {
+     "year": 2019,
+     "drive": "4WD",
+     "mileage": "72,000 km",
+     "color": "不明",
+     "import_year": 2023,
+     "price": 89.0,
+     "wheel": "RHD"
+    }
+   ]
+  },
   "honda|cr-v-5": {
    "last_seen": "2026-12-23",
    "gone_since": "2026-12-24",
