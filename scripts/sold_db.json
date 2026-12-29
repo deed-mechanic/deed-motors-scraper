@@ -1,22 +1,6 @@
 {
- "updated_at": "2026-12-28 00:25",
+ "updated_at": "2026-12-29 15:49",
  "data": {
-  "honda|cr-v-5": {
-   "last_seen": "2026-12-23",
-   "gone_since": "2026-12-24",
-   "n": 1,
-   "records": [
-    {
-     "year": 2018,
-     "drive": "4WD",
-     "mileage": "104,061 km",
-     "color": "不明",
-     "import_year": 2026,
-     "price": 55.0,
-     "wheel": "RHD"
-    }
-   ]
-  },
   "honda|odyssey": {
    "last_seen": "2026-11-02",
    "gone_since": "2026-11-03",
@@ -143,6 +127,21 @@
      "color": "不明",
      "import_year": 2019,
      "price": 260.0
+    }
+   ]
+  },
+  "volkswagen|golf-7": {
+   "last_seen": "2026-12-28",
+   "gone_since": "2026-12-29",
+   "n": 1,
+   "records": [
+    {
+     "year": 2013,
+     "drive": "不明",
+     "mileage": "118,000 km",
+     "color": "不明",
+     "import_year": 2022,
+     "price": 14.0
     }
    ]
   },
