@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-31 00:31",
+ "updated_at": "2027-01-02 00:26",
  "data": {
+  "dongfeng|voyah-free": {
+   "last_seen": "2026-12-31",
+   "gone_since": "2027-01-02",
+   "n": 1,
+   "records": [
+    {
+     "year": 2022,
+     "drive": "4WD",
+     "mileage": "19,500 km",
+     "color": "不明",
+     "import_year": 2022,
+     "price": 130.0,
+     "wheel": "LHD"
+    }
+   ]
+  },
   "honda|odyssey": {
    "last_seen": "2026-11-02",
    "gone_since": "2026-11-03",
